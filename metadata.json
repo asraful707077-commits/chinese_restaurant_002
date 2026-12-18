@@ -1,0 +1,6 @@
+{
+  "name": "Qingci — Contemporary Chinese Dining",
+  "description": "An editorial Chinese fine-dining digital experience featuring a dynamic four-period time-based atmosphere engine, online ordering, table reservations, customer accounts, and an enterprise restaurant management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

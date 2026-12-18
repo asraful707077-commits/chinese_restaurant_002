@@ -1,0 +1,4670 @@
+{
+  "version": 2,
+  "settings": {
+    "name": "Qingci",
+    "chineseName": "青瓷灶",
+    "tagline": "Contemporary Chinese Gastronomy & Tea Salon",
+    "description": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light, Qingci pairs heritage Chinese flame cooking with seasonal Californian produce.",
+    "address": "742 Commercial Street",
+    "cityLine": "San Francisco, CA 94108",
+    "phone": "+1 (415) 555-0190",
+    "email": "concierge@qingcidining.com",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "taxRate": 0.08875,
+    "deliveryFee": 6,
+    "freeDeliveryThreshold": 85,
+    "openingHours": [
+      {
+        "days": "Tuesday – Friday",
+        "morning": "Tea & Dim Sum · 10:30 – 14:30",
+        "lunch": "Lunch Salon · 12:00 – 15:00",
+        "dinner": "Dinner · 17:30 – 22:30"
+      },
+      {
+        "days": "Saturday – Sunday",
+        "morning": "Morning Dim Sum · 09:30 – 14:30",
+        "lunch": "Afternoon Tea · 14:30 – 17:00",
+        "dinner": "Dinner · 17:30 – 23:00"
+      },
+      {
+        "days": "Monday",
+        "morning": "Closed for kiln prep & broth ageing",
+        "lunch": "Closed",
+        "dinner": "Private Events by Inquiry"
+      }
+    ],
+    "socialInstagram": "@qingci.dining",
+    "socialWechat": "QingciSF",
+    "reservationLeadHours": 2,
+    "acceptingOrders": true
+  },
+  "adminCredential": null,
+  "categories": [
+    {
+      "id": "cat-starters",
+      "slug": "signature-starters",
+      "name": "Signature Starters",
+      "chineseName": "凉品前菜",
+      "description": "Cold-cured botanicals, delicate pickles, and crisp architectural small plates.",
+      "sortOrder": 1,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "visualTone": "#2C5E4F"
+    },
+    {
+      "id": "cat-soups",
+      "slug": "traditional-soups",
+      "name": "Traditional Soups",
+      "chineseName": "古法炖汤",
+      "description": "Double-boiled mineral broths infused slowly in hand-thrown clay vessels.",
+      "sortOrder": 2,
+      "imageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+      "visualTone": "#55603E"
+    },
+    {
+      "id": "cat-dumplings",
+      "slug": "handmade-dumplings",
+      "name": "Handmade Dumplings",
+      "chineseName": "手工点心",
+      "description": "Eighteen-fold soup dumplings and pleated silk-skin parcels steamed to order.",
+      "sortOrder": 3,
+      "imageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+      "visualTone": "#6E5B49"
+    },
+    {
+      "id": "cat-noodles",
+      "slug": "wok-fried-noodles",
+      "name": "Wok-Fried Noodles",
+      "chineseName": "锅气面点",
+      "description": "Hand-pulled ribbons kissed by cast-iron flame and aged dark soy emulsions.",
+      "sortOrder": 4,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "visualTone": "#B4532A"
+    },
+    {
+      "id": "cat-fried-rice",
+      "slug": "signature-fried-rice",
+      "name": "Signature Fried Rice",
+      "chineseName": "金粒炒饭",
+      "description": "Dry-aged Wuchang jasmine rice tossed over roaring heat until every grain sings.",
+      "sortOrder": 5,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "visualTone": "#C28426"
+    },
+    {
+      "id": "cat-chicken",
+      "slug": "chinese-chicken",
+      "name": "Chinese Chicken",
+      "chineseName": "珍禽美馔",
+      "description": "Free-range poultry lacquered with mountain honey, Shaoxing wine, and white tea.",
+      "sortOrder": 6,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "visualTone": "#8C4D33"
+    },
+    {
+      "id": "cat-beef",
+      "slug": "premium-beef",
+      "name": "Premium Beef",
+      "chineseName": "御品和牛",
+      "description": "Marbled cuts married with fermented black beans, green Sichuan peppercorn, and smoke.",
+      "sortOrder": 7,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "visualTone": "#7E3F52"
+    },
+    {
+      "id": "cat-seafood",
+      "slug": "seafood-selection",
+      "name": "Seafood Selection",
+      "chineseName": "江海鲜肴",
+      "description": "Line-caught coastal delicacies steamed gently with ginger oil and vintage rice wine.",
+      "sortOrder": 8,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "visualTone": "#2E6F5E"
+    },
+    {
+      "id": "cat-vegetarian",
+      "slug": "vegetarian-collection",
+      "name": "Vegetarian Collection",
+      "chineseName": "山野素韵",
+      "description": "Foraged mountain fungi, stone-ground silken tofu, and seasonal heirloom greens.",
+      "sortOrder": 9,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "visualTone": "#4F635B"
+    },
+    {
+      "id": "cat-chef",
+      "slug": "chefs-signature",
+      "name": "Chef's Signature",
+      "chineseName": "主厨典藏",
+      "description": "Limited-service heirloom compositions led by Executive Chef Lin Wei.",
+      "sortOrder": 10,
+      "imageUrl": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+      "visualTone": "#A37B46"
+    },
+    {
+      "id": "cat-desserts",
+      "slug": "desserts",
+      "name": "Desserts",
+      "chineseName": "雅韵甜品",
+      "description": "Low-sugar botanical finales with osmanthus jelly, roasted oolong, and black sesame.",
+      "sortOrder": 11,
+      "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+      "visualTone": "#8D6E63"
+    },
+    {
+      "id": "cat-beverages",
+      "slug": "beverages",
+      "name": "Beverages",
+      "chineseName": "茗茶佳酿",
+      "description": "Single-origin high-mountain oolongs, cold-brewed infusions, and house zero-proof elixirs.",
+      "sortOrder": 12,
+      "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+      "visualTone": "#3B5249"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "dish-peking-duck",
+      "slug": "lacquered-peking-duck",
+      "categoryId": "cat-chef",
+      "name": "Lacquered Heritage Duck",
+      "chineseName": "青瓷果木烤鸭",
+      "description": "48-hour air-dried duck glazed with jujube honey and sliced tableside over charred cedar.",
+      "longDescription": "Hung in our cedar drying vault for two full days, basted with aged maltose and red jujube reduction, then roasted slowly over orchard applewood until the skin shatters like glazed porcelain. Served with warm lotus pancakes, young scallions, and house-fermented sweet bean.",
+      "price": 68,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "galleryAccent": "#2C5E4F",
+      "ingredients": [
+        "Heritage duck",
+        "Jujube honey",
+        "Chinkiang vinegar",
+        "Lotus pancakes",
+        "Pickled plum",
+        "Heirloom scallion"
+      ],
+      "dietaryTags": [
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [
+        {
+          "id": "size",
+          "name": "Portion",
+          "required": true,
+          "choices": [
+            {
+              "id": "half",
+              "label": "Half Bird (2 guests)",
+              "priceDelta": 0
+            },
+            {
+              "id": "whole",
+              "label": "Whole Bird (4 guests)",
+              "priceDelta": 56
+            }
+          ]
+        },
+        {
+          "id": "accompaniment",
+          "name": "Extra Service",
+          "required": false,
+          "choices": [
+            {
+              "id": "none",
+              "label": "Classic Service",
+              "priceDelta": 0
+            },
+            {
+              "id": "caviar",
+              "label": "Osetra Caviar Supplement",
+              "priceDelta": 34
+            },
+            {
+              "id": "pancakes",
+              "label": "Additional Pancake Basket",
+              "priceDelta": 8
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": false,
+      "prepMinutes": 28,
+      "calories": 780,
+      "servingNote": "Carved in two courses upon request",
+      "createdAt": "2026-11-03T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-xlb-crab",
+      "slug": "crab-roe-xiao-long-bao",
+      "categoryId": "cat-dumplings",
+      "name": "Crab Roe Xiao Long Bao",
+      "chineseName": "蟹粉小笼包",
+      "description": "Six 18-fold translucent soup dumplings brimming with golden hairy crab broth.",
+      "longDescription": "Each parcel is hand-rolled to a paper-thin 4.5-gram wrapper and folded eighteen times around Berkshire pork, sweet blue crab roe, and twelve-hour ginger consommé. Served steaming in woven bamboo with aged Chinkiang vinegar and slivered young ginger.",
+      "price": 24,
+      "discountPrice": 21,
+      "imageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+      "galleryAccent": "#6E5B49",
+      "ingredients": [
+        "Berkshire pork",
+        "Sweet crab roe",
+        "Ginger thread",
+        "Chinkiang vinegar",
+        "Unbleached pastry flour"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [
+        {
+          "id": "count",
+          "name": "Steamer Size",
+          "required": true,
+          "choices": [
+            {
+              "id": "six",
+              "label": "6 Pieces",
+              "priceDelta": 0
+            },
+            {
+              "id": "nine",
+              "label": "9 Pieces",
+              "priceDelta": 10
+            }
+          ]
+        },
+        {
+          "id": "dip",
+          "name": "Vinegar Pairing",
+          "required": false,
+          "choices": [
+            {
+              "id": "classic",
+              "label": "Aged Black Vinegar & Ginger",
+              "priceDelta": 0
+            },
+            {
+              "id": "chili",
+              "label": "Smoked Chili Oil Supplement",
+              "priceDelta": 2
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": true,
+      "prepMinutes": 14,
+      "calories": 410,
+      "servingNote": "Allow 45 seconds before first bite",
+      "createdAt": "2026-11-08T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-wagyu-mapo",
+      "slug": "wagyu-mapo-tofu",
+      "categoryId": "cat-beef",
+      "name": "A5 Wagyu Mapo Tofu",
+      "chineseName": "和牛麻婆豆腐",
+      "description": "Hand-set silken tofu braised with dry-aged Wagyu, three-year Pixian bean paste, and numbing red peppercorn.",
+      "longDescription": "Our signature homage to Chengdu balances velvety custardy tofu against finely diced seared A5 Wagyu, fermented Pixian doubanjiang aged in earthenware crocks, and cold-pressed Hanyuan red Sichuan peppercorn oil for a lingering citrus-floral warmth.",
+      "price": 38,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "galleryAccent": "#7E3F52",
+      "ingredients": [
+        "A5 Wagyu beef",
+        "House silken tofu",
+        "Aged Pixian doubanjiang",
+        "Sichuan peppercorn",
+        "Leek greens"
+      ],
+      "dietaryTags": [
+        "Dairy-Free"
+      ],
+      "spiceLevel": 2,
+      "customizations": [
+        {
+          "id": "spice",
+          "name": "Heat Level",
+          "required": true,
+          "choices": [
+            {
+              "id": "mild",
+              "label": "Gentle Warmth",
+              "priceDelta": 0
+            },
+            {
+              "id": "medium",
+              "label": "Classic Chengdu",
+              "priceDelta": 0
+            },
+            {
+              "id": "fiery",
+              "label": "Extra Mala Numbing",
+              "priceDelta": 1
+            }
+          ]
+        },
+        {
+          "id": "rice",
+          "name": "Add Rice",
+          "required": false,
+          "choices": [
+            {
+              "id": "none",
+              "label": "No Rice",
+              "priceDelta": 0
+            },
+            {
+              "id": "wuchang",
+              "label": "Steamed Wuchang Rice",
+              "priceDelta": 5
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": false,
+      "prepMinutes": 16,
+      "calories": 620,
+      "servingNote": "Served bubbling in fired stoneware",
+      "createdAt": "2026-11-08T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-sesame-noodles",
+      "slug": "wok-seared-dan-dan-noodles",
+      "categoryId": "cat-noodles",
+      "name": "Charred Scallion Sesame Noodles",
+      "chineseName": "焦葱黑麻手擀面",
+      "description": "Hand-pulled alkaline noodles tossed in toasted sesame chili emulsion with blistered baby bok choy.",
+      "longDescription": "Pulled daily from stone-milled winter wheat and dropped over a roaring carbon-steel wok for subtle smoke. Dressed in roasted white sesame paste, crispy golden garlic chips, sweet soy reduction, and blistered heirloom baby bok choy.",
+      "price": 22,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "galleryAccent": "#B4532A",
+      "ingredients": [
+        "Hand-pulled wheat noodles",
+        "Roasted sesame paste",
+        "Baby bok choy",
+        "Garlic crisps",
+        "Black soy glaze"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free",
+        "Contains Nuts"
+      ],
+      "spiceLevel": 1,
+      "customizations": [
+        {
+          "id": "protein",
+          "name": "Add Topping",
+          "required": false,
+          "choices": [
+            {
+              "id": "veg",
+              "label": "Keep Botanical (Vegan)",
+              "priceDelta": 0
+            },
+            {
+              "id": "pork",
+              "label": "Crisp Heritage Pork",
+              "priceDelta": 6
+            },
+            {
+              "id": "egg",
+              "label": "Soy-Cured Ajitama Egg",
+              "priceDelta": 4
+            }
+          ]
+        },
+        {
+          "id": "spice",
+          "name": "Chili Crisp",
+          "required": true,
+          "choices": [
+            {
+              "id": "mild",
+              "label": "Lightly Dressed",
+              "priceDelta": 0
+            },
+            {
+              "id": "medium",
+              "label": "House Chili Oil",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 12,
+      "calories": 540,
+      "servingNote": "Toss immediately while glossy",
+      "createdAt": "2026-11-10T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-emerald-cucumber",
+      "slug": "smashed-emerald-cucumber",
+      "categoryId": "cat-starters",
+      "name": "Emerald Persian Cucumber",
+      "chineseName": "青玉拍黄瓜",
+      "description": "Crisp ribboned cucumbers dressed in white soy, toasted perilla oil, and aged rice vinegar.",
+      "longDescription": "Chilled Persian cucumbers lightly smashed for bright crunch, marinated in white balsamic rice vinegar, green garlic confit, and aromatic cold-pressed perilla seed oil.",
+      "price": 14,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "galleryAccent": "#2C5E4F",
+      "ingredients": [
+        "Persian cucumber",
+        "Perilla oil",
+        "White soy",
+        "Aged rice vinegar",
+        "Sesame"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 1,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": false,
+      "seasonal": true,
+      "prepMinutes": 6,
+      "calories": 140,
+      "servingNote": "Served chilled",
+      "createdAt": "2026-11-13T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-drunken-abalone",
+      "slug": "shaoxing-drunken-abalone",
+      "categoryId": "cat-starters",
+      "name": "Aged Shaoxing Abalone",
+      "chineseName": "花雕冰镇鲍鱼",
+      "description": "Tender steamed abalone steeped overnight in 12-year yellow rice wine and white lotus petals.",
+      "longDescription": "Poached gently to retain oceanic sweetness, then rested in an aromatic cold infusion of vintage Shaoxing wine, rock sugar, tangerine peel, and chrysanthemum.",
+      "price": 29,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+      "galleryAccent": "#2E6F5E",
+      "ingredients": [
+        "Pacific abalone",
+        "12-year Shaoxing wine",
+        "Aged tangerine peel",
+        "Chrysanthemum"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": true,
+      "seasonal": true,
+      "prepMinutes": 8,
+      "calories": 210,
+      "servingNote": "Chilled porcelain presentation",
+      "createdAt": "2026-11-13T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-matsutake-broth",
+      "slug": "double-boiled-matsutake-soup",
+      "categoryId": "cat-soups",
+      "name": "Double-Boiled Matsutake Consommé",
+      "chineseName": "松茸清炖竹荪汤",
+      "description": "Crystal-clear eight-hour capon broth poured tableside over wild pine mushrooms and bamboo pith.",
+      "longDescription": "Slow-steamed in sealed celadon teapots to trap every fragrant volatile oil of wild Yunnan matsutake, delicate bamboo pith, and sweet wolfberry.",
+      "price": 26,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+      "galleryAccent": "#55603E",
+      "ingredients": [
+        "Wild matsutake",
+        "Bamboo pith",
+        "Heritage capon broth",
+        "Goji berry",
+        "Young ginger"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [
+        {
+          "id": "style",
+          "name": "Broth Base",
+          "required": true,
+          "choices": [
+            {
+              "id": "capon",
+              "label": "Golden Capon Consommé",
+              "priceDelta": 0
+            },
+            {
+              "id": "veg",
+              "label": "Roasted Kelp & Mushroom (Vegan)",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": true,
+      "prepMinutes": 10,
+      "calories": 180,
+      "servingNote": "Poured from individual clay teapot",
+      "createdAt": "2026-11-16T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-hot-sour",
+      "slug": "black-vinegar-wild-mushroom-soup",
+      "categoryId": "cat-soups",
+      "name": "Smoked Black Vinegar Soup",
+      "chineseName": "陈醋野菌酸辣羹",
+      "description": "A silkier, balanced take on classic hot-and-sour with wood ear, lily buds, and white pepper.",
+      "longDescription": "Crafted with ten-year aged Shanxi vinegar, freshly cracked Sarawak white pepper, heirloom silken tofu ribbons, and golden shiitake julienne.",
+      "price": 18,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "galleryAccent": "#8C4D33",
+      "ingredients": [
+        "Shanxi aged vinegar",
+        "Wood ear mushroom",
+        "Silken tofu",
+        "Sarawak white pepper",
+        "Lily buds"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 2,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 10,
+      "calories": 220,
+      "servingNote": "Serves 1–2",
+      "createdAt": "2026-11-16T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-truffle-har-gow",
+      "slug": "black-truffle-har-gow",
+      "categoryId": "cat-dumplings",
+      "name": "Black Truffle Crystal Har Gow",
+      "chineseName": "黑松露水晶虾饺",
+      "description": "Four pleated crystal-skin dumplings folded with sweet wild tiger prawn and winter truffle.",
+      "longDescription": "Steamed in translucent wheat-starch pastry until pearlescent, filled with hand-chopped wild shrimp, crisp winter bamboo shoot, and aromatic black truffle butter.",
+      "price": 22,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+      "galleryAccent": "#6E5B49",
+      "ingredients": [
+        "Wild tiger prawn",
+        "Winter black truffle",
+        "Bamboo shoot",
+        "Wheat starch wrapper"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 12,
+      "calories": 290,
+      "servingNote": "Steamed to order",
+      "createdAt": "2026-11-18T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-scallion-wonton",
+      "slug": "chili-oil-prawn-wontons",
+      "categoryId": "cat-dumplings",
+      "name": "Red Oil Heritage Wontons",
+      "chineseName": "红油鲜虾抄手",
+      "description": "Silky folded wontons resting in fragrant sweet soy, toasted peanut, and aromatic chili oil.",
+      "longDescription": "Thin handmade wrappers embrace Berkshire pork and sweet shrimp, glossed with house-steeped star anise chili oil and aged black vinegar.",
+      "price": 19,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "galleryAccent": "#B4532A",
+      "ingredients": [
+        "Heritage pork",
+        "Wild shrimp",
+        "House chili oil",
+        "Sweet dark soy",
+        "Cilantro"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish",
+        "Contains Nuts",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 2,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 11,
+      "calories": 380,
+      "servingNote": "6 pieces per bowl",
+      "createdAt": "2026-11-18T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-lobster-efu",
+      "slug": "ginger-scallion-lobster-noodles",
+      "categoryId": "cat-noodles",
+      "name": "Ginger-Scallion Lobster Yi Mein",
+      "chineseName": "姜葱龙虾伊面",
+      "description": "Braised golden egg noodles cradling sweet butter-poached lobster tail and charred ginger.",
+      "longDescription": "Bouncy braised yi mein noodles soak up rich crustacean jus perfumed with young yellow chives, ginger oil, and Shaoxing reduction.",
+      "price": 46,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "galleryAccent": "#B4532A",
+      "ingredients": [
+        "Maine lobster tail",
+        "Yi mein egg noodles",
+        "Yellow chives",
+        "Ginger",
+        "Shaoxing wine"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": true,
+      "seasonal": true,
+      "prepMinutes": 20,
+      "calories": 690,
+      "servingNote": "Ideal for sharing",
+      "createdAt": "2026-11-20T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-golden-fried-rice",
+      "slug": "golden-egg-wuchang-fried-rice",
+      "categoryId": "cat-fried-rice",
+      "name": "Imperial Golden Wuchang Rice",
+      "chineseName": "翡翠金粒炒饭",
+      "description": "Each jasmine grain lacquered in pasture-raised egg yolk with sweet jade scallop and crisp ginger.",
+      "longDescription": "Using single-harvest Wuchang rice lightly dried overnight, stir-fried at peak wok-hei heat with golden yolk emulsion, seared Hokkaido scallop, and fragrant scallion ash.",
+      "price": 28,
+      "discountPrice": 25,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "galleryAccent": "#C28426",
+      "ingredients": [
+        "Wuchang jasmine rice",
+        "Pasture egg yolk",
+        "Hokkaido scallop",
+        "Crisp ginger",
+        "Chive"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [
+        {
+          "id": "addon",
+          "name": "Enhancement",
+          "required": false,
+          "choices": [
+            {
+              "id": "classic",
+              "label": "Classic Scallop",
+              "priceDelta": 0
+            },
+            {
+              "id": "crab",
+              "label": "Extra Blue Crab Meat",
+              "priceDelta": 12
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 14,
+      "calories": 560,
+      "servingNote": "High-flame cast-iron finish",
+      "createdAt": "2026-11-22T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-black-garlic-rice",
+      "slug": "black-garlic-mushroom-fried-rice",
+      "categoryId": "cat-fried-rice",
+      "name": "Aged Black Garlic Fried Rice",
+      "chineseName": "黑蒜野菌炒饭",
+      "description": "Smoky wok-tossed rice with fermented black garlic, maitake mushrooms, and crisp pine nuts.",
+      "longDescription": "Deeply savory and completely plant-based, combining slow-fermented sweet black garlic paste with crispy roasted maitake clusters and toasted pine nuts.",
+      "price": 22,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "galleryAccent": "#55603E",
+      "ingredients": [
+        "Wuchang rice",
+        "Black garlic",
+        "Maitake mushroom",
+        "Pine nuts",
+        "Tamari"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Contains Nuts"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 12,
+      "calories": 480,
+      "servingNote": "Gluten-free certified tamari",
+      "createdAt": "2026-11-23T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-tea-chicken",
+      "slug": "longjing-tea-smoked-chicken",
+      "categoryId": "cat-chicken",
+      "name": "Longjing Tea-Smoked Chicken",
+      "chineseName": "龙井烟熏童子鸡",
+      "description": "Half heritage chicken cold-smoked over West Lake green tea leaves and camphor wood.",
+      "longDescription": "Brined for twenty-four hours in star anise and white peppercorn, gently steamed, then smoked under a glass cloche with roasted Dragon Well tea and toasted brown rice.",
+      "price": 34,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "galleryAccent": "#8C4D33",
+      "ingredients": [
+        "Free-range chicken",
+        "Longjing green tea",
+        "Sichuan salt",
+        "Star anise",
+        "Ginger scallion sauce"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": false,
+      "prepMinutes": 18,
+      "calories": 610,
+      "servingNote": "Accompanied by smoked sea salt",
+      "createdAt": "2026-11-24T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-chongqing-chicken",
+      "slug": "crispy-chongqing-mala-chicken",
+      "categoryId": "cat-chicken",
+      "name": "Chongqing Aromatic Chili Chicken",
+      "chineseName": "歌乐山辣子鸡",
+      "description": "Crisp organic chicken thighs tossed in heirloom dried chilies, toasted sesame, and sweet basil.",
+      "longDescription": "A refined expression of the beloved Sichuan classic — crackling boneless chicken buried in mild-to-hot toasted Erjingtiao chilies and fragrant green peppercorns.",
+      "price": 27,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "galleryAccent": "#B4532A",
+      "ingredients": [
+        "Organic chicken thigh",
+        "Erjingtiao dried chili",
+        "Green Sichuan peppercorn",
+        "Thai basil",
+        "Sesame"
+      ],
+      "dietaryTags": [
+        "Dairy-Free"
+      ],
+      "spiceLevel": 3,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 15,
+      "calories": 640,
+      "servingNote": "Aromatic bold spice profile",
+      "createdAt": "2026-11-24T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-short-rib",
+      "slug": "black-vinegar-glazed-short-rib",
+      "categoryId": "cat-beef",
+      "name": "Aged Vinegar Charred Short Rib",
+      "chineseName": "陈醋焦香牛小排",
+      "description": "Twelve-hour braised prime short rib caramelized in pomegranate molasses and Chinkiang glaze.",
+      "longDescription": "Fork-tender bone-in short rib glazed repeatedly over open charcoal until deep mahogany, resting atop charred pearl onions and pickled lotus root.",
+      "price": 54,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "galleryAccent": "#7E3F52",
+      "ingredients": [
+        "Prime beef short rib",
+        "Chinkiang black vinegar",
+        "Lotus root",
+        "Pearl onion",
+        "Star anise"
+      ],
+      "dietaryTags": [
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": false,
+      "prepMinutes": 22,
+      "calories": 820,
+      "servingNote": "Recommended with Wuchang rice",
+      "createdAt": "2026-11-26T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-sea-bass",
+      "slug": "steamed-wild-sea-bass",
+      "categoryId": "cat-seafood",
+      "name": "Steamed Wild Sea Bass",
+      "chineseName": "清蒸野生海鲈",
+      "description": "Delicate white fillet dressed in sizzling scallion oil, sweet soy, and golden julienned ginger.",
+      "longDescription": "Line-caught sea bass gently steamed to silky flake, finished tableside with smoking peanut oil poured over tender scallion curls and aged house fish soy.",
+      "price": 42,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "galleryAccent": "#2E6F5E",
+      "ingredients": [
+        "Wild sea bass",
+        "Aged sweet soy",
+        "Young ginger",
+        "Spring scallion",
+        "Coriander"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": true,
+      "seasonal": true,
+      "prepMinutes": 18,
+      "calories": 430,
+      "servingNote": "Table-finished aromatic oil",
+      "createdAt": "2026-11-28T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-typhoon-prawns",
+      "slug": "typhoon-shelter-tiger-prawns",
+      "categoryId": "cat-seafood",
+      "name": "Typhoon Shelter Tiger Prawns",
+      "chineseName": "避风塘黑虎虾",
+      "description": "Crisp jumbo prawns buried in golden fried garlic crumbs, fermented black beans, and sea salt.",
+      "longDescription": "Inspired by Hong Kong harbor kitchens, featuring flaky golden garlic crisp, delicate red chili curls, and springy sweet wild prawns.",
+      "price": 36,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "galleryAccent": "#C28426",
+      "ingredients": [
+        "Wild black tiger prawns",
+        "Crispy garlic",
+        "Fermented black bean",
+        "Red chili",
+        "Scallion"
+      ],
+      "dietaryTags": [
+        "Contains Shellfish",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 1,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 15,
+      "calories": 510,
+      "servingNote": "Served shell-on for flavor",
+      "createdAt": "2026-11-28T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-braised-eggplant",
+      "slug": "miso-yu-xiang-eggplant",
+      "categoryId": "cat-vegetarian",
+      "name": "Claypot Yu-Xiang Eggplant",
+      "chineseName": "鱼香砂锅茄子",
+      "description": "Velvety Japanese eggplant lacquered with pickled chili garlic sauce, wood ear, and crisp basil.",
+      "longDescription": "Flash-seared until tender inside and caramelized outside, braised briefly in tangy-sweet pickled chili emulsion and finished with fresh purple basil.",
+      "price": 20,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+      "galleryAccent": "#4F635B",
+      "ingredients": [
+        "Japanese eggplant",
+        "Pickled red chili",
+        "Wood ear mushroom",
+        "Garlic",
+        "Purple basil"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 2,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 13,
+      "calories": 320,
+      "servingNote": "Served in heated clay vessel",
+      "createdAt": "2026-11-30T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-charred-gai-lan",
+      "slug": "charred-gai-lan-mushroom-jus",
+      "categoryId": "cat-vegetarian",
+      "name": "Charred Gai Lan & Shiitake Jus",
+      "chineseName": "炭烤芥兰素蚝油",
+      "description": "Crisp Chinese broccoli kissed by high flame with roasted shiitake velvet reduction.",
+      "longDescription": "Blanched briefly and blistered over hot iron to preserve jade snap, finished with slow-reduced mushroom oyster sauce and golden shallots.",
+      "price": 16,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+      "galleryAccent": "#2C5E4F",
+      "ingredients": [
+        "Organic gai lan",
+        "Shiitake mushroom reduction",
+        "Crispy shallot",
+        "Garlic oil"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": false,
+      "seasonal": true,
+      "prepMinutes": 9,
+      "calories": 165,
+      "servingNote": "Seasonal local farm harvest",
+      "createdAt": "2026-11-30T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-osmanthus-jelly",
+      "slug": "osmanthus-pear-panna-cotta",
+      "categoryId": "cat-desserts",
+      "name": "Osmanthus & Poached Pear Silk",
+      "chineseName": "桂花雪梨凝露",
+      "description": "Delicate almond milk curd crowned with translucent honey-osmanthus jelly and crisp pear.",
+      "longDescription": "Stone-ground apricot kernel custard with barely-there sweetness, layered with golden autumn osmanthus blossoms suspended in chilled spring water gel.",
+      "price": 15,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+      "galleryAccent": "#A37B46",
+      "ingredients": [
+        "Apricot kernel milk",
+        "Golden osmanthus blossom",
+        "Asian pear",
+        "Raw mountain honey"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Contains Nuts"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": true,
+      "prepMinutes": 5,
+      "calories": 240,
+      "servingNote": "Chilled porcelain coupe",
+      "createdAt": "2026-12-03T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-sesame-mille",
+      "slug": "roasted-black-sesame-tart",
+      "categoryId": "cat-desserts",
+      "name": "Roasted Black Sesame & Oolong Tart",
+      "chineseName": "黑芝麻乌龙茶塔",
+      "description": "Dark stone-milled sesame ganache folded with smoked Da Hong Pao cream and sea salt.",
+      "longDescription": "Intensely nutty roasted black sesame custard inside a crisp buckwheat cocoa shell, paired with lightly whipped charcoal-roasted oolong cream.",
+      "price": 16,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+      "galleryAccent": "#3B5249",
+      "ingredients": [
+        "Black sesame paste",
+        "Da Hong Pao oolong",
+        "Buckwheat shell",
+        "Sea salt"
+      ],
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": false,
+      "chefSpecial": false,
+      "seasonal": false,
+      "prepMinutes": 5,
+      "calories": 310,
+      "servingNote": "Served with roasted barley crisp",
+      "createdAt": "2026-12-03T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-alishan-oolong",
+      "slug": "alishan-high-mountain-oolong",
+      "categoryId": "cat-beverages",
+      "name": "Alishan High-Mountain Oolong",
+      "chineseName": "阿里山清香乌龙",
+      "description": "Whole-leaf spring harvest brewed gongfu style with orchid aromatics and creamy finish.",
+      "longDescription": "Sourced from 1,400-meter mist-shrouded gardens, steeped in handmade Yixing-inspired celadon vessels for three fragrant infusions.",
+      "price": 12,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+      "galleryAccent": "#2C5E4F",
+      "ingredients": [
+        "Single-origin Alishan tea leaves",
+        "Filtered spring water"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [
+        {
+          "id": "temp",
+          "name": "Service",
+          "required": true,
+          "choices": [
+            {
+              "id": "hot",
+              "label": "Hot Gongfu Pot",
+              "priceDelta": 0
+            },
+            {
+              "id": "cold",
+              "label": "24-Hour Cold Brew Carafe",
+              "priceDelta": 2
+            }
+          ]
+        }
+      ],
+      "available": true,
+      "popular": true,
+      "chefSpecial": true,
+      "seasonal": false,
+      "prepMinutes": 5,
+      "calories": 0,
+      "servingNote": "Includes three complimentary steeps",
+      "createdAt": "2026-12-06T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    },
+    {
+      "id": "dish-plum-elixir",
+      "slug": "smoked-plum-yuzu-elixir",
+      "categoryId": "cat-beverages",
+      "name": "Smoked Plum & Yuzu Tonic",
+      "chineseName": "乌梅柚子气泡饮",
+      "description": "Zero-proof botanical spritz of house-brewed smoked plum tea, fresh yuzu, and tonic.",
+      "longDescription": "A modern interpretation of traditional Beijing suanmeitang crafted with dried dark plum, hawthorn berry, pressed yuzu juice, and fine mineral bubbles.",
+      "price": 11,
+      "discountPrice": null,
+      "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "galleryAccent": "#7E3F52",
+      "ingredients": [
+        "Smoked dark plum",
+        "Hawthorn berry",
+        "Fresh yuzu",
+        "Osmanthus",
+        "Mineral soda"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Dairy-Free"
+      ],
+      "spiceLevel": 0,
+      "customizations": [],
+      "available": true,
+      "popular": true,
+      "chefSpecial": false,
+      "seasonal": true,
+      "prepMinutes": 4,
+      "calories": 95,
+      "servingNote": "Zero-proof house elixir",
+      "createdAt": "2026-12-06T19:00:00.000Z",
+      "updatedAt": "2026-12-18T16:24:58.598Z"
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-c1",
+      "label": "C1",
+      "zone": "Courtyard",
+      "capacity": 2,
+      "minGuests": 1,
+      "isActive": true
+    },
+    {
+      "id": "tbl-c2",
+      "label": "C2",
+      "zone": "Courtyard",
+      "capacity": 4,
+      "minGuests": 2,
+      "isActive": true
+    },
+    {
+      "id": "tbl-c3",
+      "label": "C3",
+      "zone": "Courtyard",
+      "capacity": 4,
+      "minGuests": 2,
+      "isActive": true
+    },
+    {
+      "id": "tbl-m1",
+      "label": "M1",
+      "zone": "Main Hall",
+      "capacity": 2,
+      "minGuests": 1,
+      "isActive": true
+    },
+    {
+      "id": "tbl-m2",
+      "label": "M2",
+      "zone": "Main Hall",
+      "capacity": 4,
+      "minGuests": 2,
+      "isActive": true
+    },
+    {
+      "id": "tbl-m3",
+      "label": "M3",
+      "zone": "Main Hall",
+      "capacity": 6,
+      "minGuests": 3,
+      "isActive": true
+    },
+    {
+      "id": "tbl-m4",
+      "label": "M4",
+      "zone": "Main Hall",
+      "capacity": 6,
+      "minGuests": 3,
+      "isActive": true
+    },
+    {
+      "id": "tbl-k1",
+      "label": "K1",
+      "zone": "Counter",
+      "capacity": 2,
+      "minGuests": 1,
+      "isActive": true
+    },
+    {
+      "id": "tbl-p1",
+      "label": "Celadon Suite",
+      "zone": "Private Room",
+      "capacity": 8,
+      "minGuests": 4,
+      "isActive": true
+    },
+    {
+      "id": "tbl-p2",
+      "label": "Pine Pavilion",
+      "zone": "Private Room",
+      "capacity": 10,
+      "minGuests": 6,
+      "isActive": true
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-demo-1",
+      "name": "Mei-Ling Zhou",
+      "email": "meiling.zhou@example.com",
+      "phone": "+1 (415) 555-0142",
+      "role": "customer",
+      "favoriteDishIds": [
+        "dish-peking-duck",
+        "dish-xlb-crab"
+      ],
+      "savedAddresses": [
+        {
+          "id": "addr-1",
+          "label": "Home",
+          "street": "820 Jackson St, Apt 6B",
+          "city": "San Francisco, CA",
+          "postalCode": "94133",
+          "instructions": "Leave with concierge"
+        }
+      ],
+      "createdAt": "2026-10-17T19:00:00.000Z",
+      "lastOrderAt": "2026-12-17T19:15:00.000Z",
+      "active": true,
+      "passwordHash": "",
+      "passwordSalt": ""
+    },
+    {
+      "id": "usr-demo-2",
+      "name": "Julian Vance",
+      "email": "julian.vance@example.com",
+      "phone": "+1 (415) 555-0188",
+      "role": "customer",
+      "favoriteDishIds": [
+        "dish-wagyu-mapo",
+        "dish-short-rib"
+      ],
+      "savedAddresses": [
+        {
+          "id": "addr-2",
+          "label": "Studio",
+          "street": "410 Pacific Ave, Floor 3",
+          "city": "San Francisco, CA",
+          "postalCode": "94133"
+        }
+      ],
+      "createdAt": "2026-10-31T19:00:00.000Z",
+      "lastOrderAt": "2026-12-16T20:10:00.000Z",
+      "active": true,
+      "passwordHash": "",
+      "passwordSalt": ""
+    },
+    {
+      "id": "usr-demo-3",
+      "name": "Sora Takahashi",
+      "email": "sora.t@example.com",
+      "phone": "+1 (415) 555-0129",
+      "role": "customer",
+      "favoriteDishIds": [
+        "dish-matsutake-broth",
+        "dish-alishan-oolong"
+      ],
+      "savedAddresses": [],
+      "createdAt": "2026-11-18T19:00:00.000Z",
+      "lastOrderAt": "2026-12-14T13:25:00.000Z",
+      "active": true,
+      "passwordHash": "",
+      "passwordSalt": ""
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1041",
+      "orderNumber": "QC-1041",
+      "userId": "usr-demo-1",
+      "customerName": "Mei-Ling Zhou",
+      "customerEmail": "meiling.zhou@example.com",
+      "customerPhone": "+1 (415) 555-0142",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-xlb-crab",
+          "name": "Crab Roe Xiao Long Bao",
+          "categoryId": "cat-dumplings",
+          "unitPrice": 21,
+          "quantity": 2,
+          "lineTotal": 42,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-sesame-noodles",
+          "name": "Charred Scallion Sesame Noodles",
+          "categoryId": "cat-noodles",
+          "unitPrice": 22,
+          "quantity": 1,
+          "lineTotal": 22,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-plum-elixir",
+          "name": "Smoked Plum & Yuzu Tonic",
+          "categoryId": "cat-beverages",
+          "unitPrice": 11,
+          "quantity": 2,
+          "lineTotal": 22,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 86,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 7.63,
+      "deliveryFee": 0,
+      "totalAmount": 93.63,
+      "status": "preparing",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1041A",
+        "lastFour": "4341",
+        "paidAt": "2026-12-18T12:15:00.000Z"
+      },
+      "createdAt": "2026-12-18T12:15:00.000Z",
+      "updatedAt": "2026-12-18T12:15:00.000Z"
+    },
+    {
+      "id": "ord-1042",
+      "orderNumber": "QC-1042",
+      "userId": null,
+      "customerName": "Daniel Park",
+      "customerEmail": "d.park@example.com",
+      "customerPhone": "+1 (415) 555-0191",
+      "fulfillmentType": "pickup",
+      "deliveryAddress": null,
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-wagyu-mapo",
+          "name": "A5 Wagyu Mapo Tofu",
+          "categoryId": "cat-beef",
+          "unitPrice": 38,
+          "quantity": 1,
+          "lineTotal": 38,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-golden-fried-rice",
+          "name": "Imperial Golden Wuchang Rice",
+          "categoryId": "cat-fried-rice",
+          "unitPrice": 25,
+          "quantity": 1,
+          "lineTotal": 25,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 63,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 5.59,
+      "deliveryFee": 0,
+      "totalAmount": 68.59,
+      "status": "pending",
+      "payment": {
+        "method": "apple_pay",
+        "status": "paid",
+        "reference": "PAY-1042A",
+        "paidAt": "2026-12-18T13:40:00.000Z"
+      },
+      "createdAt": "2026-12-18T13:40:00.000Z",
+      "updatedAt": "2026-12-18T13:40:00.000Z"
+    },
+    {
+      "id": "ord-1043",
+      "orderNumber": "QC-1043",
+      "userId": null,
+      "customerName": "Clara Sterling",
+      "customerEmail": "clara@example.com",
+      "customerPhone": "+1 (415) 555-0166",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-peking-duck",
+          "name": "Lacquered Heritage Duck",
+          "categoryId": "cat-chef",
+          "unitPrice": 68,
+          "quantity": 1,
+          "lineTotal": 68,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-matsutake-broth",
+          "name": "Double-Boiled Matsutake Consommé",
+          "categoryId": "cat-soups",
+          "unitPrice": 26,
+          "quantity": 2,
+          "lineTotal": 52,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-osmanthus-jelly",
+          "name": "Osmanthus & Poached Pear Silk",
+          "categoryId": "cat-desserts",
+          "unitPrice": 15,
+          "quantity": 2,
+          "lineTotal": 30,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 150,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 13.31,
+      "deliveryFee": 0,
+      "totalAmount": 163.31,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1043A",
+        "lastFour": "4343",
+        "paidAt": "2026-12-17T19:20:00.000Z"
+      },
+      "createdAt": "2026-12-17T19:20:00.000Z",
+      "updatedAt": "2026-12-17T19:20:00.000Z"
+    },
+    {
+      "id": "ord-1044",
+      "orderNumber": "QC-1044",
+      "userId": "usr-demo-2",
+      "customerName": "Julian Vance",
+      "customerEmail": "julian.vance@example.com",
+      "customerPhone": "+1 (415) 555-0188",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-short-rib",
+          "name": "Aged Vinegar Charred Short Rib",
+          "categoryId": "cat-beef",
+          "unitPrice": 54,
+          "quantity": 1,
+          "lineTotal": 54,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-chongqing-chicken",
+          "name": "Chongqing Aromatic Chili Chicken",
+          "categoryId": "cat-chicken",
+          "unitPrice": 27,
+          "quantity": 1,
+          "lineTotal": 27,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-charred-gai-lan",
+          "name": "Charred Gai Lan & Shiitake Jus",
+          "categoryId": "cat-vegetarian",
+          "unitPrice": 16,
+          "quantity": 1,
+          "lineTotal": 16,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 97,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 8.61,
+      "deliveryFee": 0,
+      "totalAmount": 105.61,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1044A",
+        "lastFour": "4344",
+        "paidAt": "2026-12-17T20:15:00.000Z"
+      },
+      "createdAt": "2026-12-17T20:15:00.000Z",
+      "updatedAt": "2026-12-17T20:15:00.000Z"
+    },
+    {
+      "id": "ord-1045",
+      "orderNumber": "QC-1045",
+      "userId": null,
+      "customerName": "Hannah Chen",
+      "customerEmail": "hannah.c@example.com",
+      "customerPhone": "+1 (415) 555-0174",
+      "fulfillmentType": "pickup",
+      "deliveryAddress": null,
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-sea-bass",
+          "name": "Steamed Wild Sea Bass",
+          "categoryId": "cat-seafood",
+          "unitPrice": 42,
+          "quantity": 1,
+          "lineTotal": 42,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-truffle-har-gow",
+          "name": "Black Truffle Crystal Har Gow",
+          "categoryId": "cat-dumplings",
+          "unitPrice": 22,
+          "quantity": 2,
+          "lineTotal": 44,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-alishan-oolong",
+          "name": "Alishan High-Mountain Oolong",
+          "categoryId": "cat-beverages",
+          "unitPrice": 12,
+          "quantity": 2,
+          "lineTotal": 24,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 110,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 9.76,
+      "deliveryFee": 0,
+      "totalAmount": 119.76,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1045A",
+        "lastFour": "4345",
+        "paidAt": "2026-12-16T18:50:00.000Z"
+      },
+      "createdAt": "2026-12-16T18:50:00.000Z",
+      "updatedAt": "2026-12-16T18:50:00.000Z"
+    },
+    {
+      "id": "ord-1046",
+      "orderNumber": "QC-1046",
+      "userId": null,
+      "customerName": "Marcus Wright",
+      "customerEmail": "marcus.w@example.com",
+      "customerPhone": "+1 (415) 555-0133",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-typhoon-prawns",
+          "name": "Typhoon Shelter Tiger Prawns",
+          "categoryId": "cat-seafood",
+          "unitPrice": 36,
+          "quantity": 1,
+          "lineTotal": 36,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-scallion-wonton",
+          "name": "Red Oil Heritage Wontons",
+          "categoryId": "cat-dumplings",
+          "unitPrice": 19,
+          "quantity": 2,
+          "lineTotal": 38,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-sesame-mille",
+          "name": "Roasted Black Sesame & Oolong Tart",
+          "categoryId": "cat-desserts",
+          "unitPrice": 16,
+          "quantity": 1,
+          "lineTotal": 16,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 90,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 7.99,
+      "deliveryFee": 0,
+      "totalAmount": 97.99,
+      "status": "completed",
+      "payment": {
+        "method": "apple_pay",
+        "status": "paid",
+        "reference": "PAY-1046A",
+        "paidAt": "2026-12-16T21:05:00.000Z"
+      },
+      "createdAt": "2026-12-16T21:05:00.000Z",
+      "updatedAt": "2026-12-16T21:05:00.000Z"
+    },
+    {
+      "id": "ord-1047",
+      "orderNumber": "QC-1047",
+      "userId": "usr-demo-3",
+      "customerName": "Sora Takahashi",
+      "customerEmail": "sora.t@example.com",
+      "customerPhone": "+1 (415) 555-0129",
+      "fulfillmentType": "pickup",
+      "deliveryAddress": null,
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-peking-duck",
+          "name": "Lacquered Heritage Duck",
+          "categoryId": "cat-chef",
+          "unitPrice": 68,
+          "quantity": 1,
+          "lineTotal": 68,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-emerald-cucumber",
+          "name": "Emerald Persian Cucumber",
+          "categoryId": "cat-starters",
+          "unitPrice": 14,
+          "quantity": 1,
+          "lineTotal": 14,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-alishan-oolong",
+          "name": "Alishan High-Mountain Oolong",
+          "categoryId": "cat-beverages",
+          "unitPrice": 12,
+          "quantity": 1,
+          "lineTotal": 12,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 94,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 8.34,
+      "deliveryFee": 0,
+      "totalAmount": 102.34,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1047A",
+        "lastFour": "4347",
+        "paidAt": "2026-12-15T19:10:00.000Z"
+      },
+      "createdAt": "2026-12-15T19:10:00.000Z",
+      "updatedAt": "2026-12-15T19:10:00.000Z"
+    },
+    {
+      "id": "ord-1048",
+      "orderNumber": "QC-1048",
+      "userId": null,
+      "customerName": "Arthur Lim",
+      "customerEmail": "arthur.lim@example.com",
+      "customerPhone": "+1 (415) 555-0118",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-lobster-efu",
+          "name": "Ginger-Scallion Lobster Yi Mein",
+          "categoryId": "cat-noodles",
+          "unitPrice": 46,
+          "quantity": 1,
+          "lineTotal": 46,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-xlb-crab",
+          "name": "Crab Roe Xiao Long Bao",
+          "categoryId": "cat-dumplings",
+          "unitPrice": 21,
+          "quantity": 2,
+          "lineTotal": 42,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 88,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 7.81,
+      "deliveryFee": 0,
+      "totalAmount": 95.81,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1048A",
+        "lastFour": "4348",
+        "paidAt": "2026-12-14T13:25:00.000Z"
+      },
+      "createdAt": "2026-12-14T13:25:00.000Z",
+      "updatedAt": "2026-12-14T13:25:00.000Z"
+    },
+    {
+      "id": "ord-1049",
+      "orderNumber": "QC-1049",
+      "userId": null,
+      "customerName": "Nadia Patel",
+      "customerEmail": "nadia.p@example.com",
+      "customerPhone": "+1 (415) 555-0155",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-braised-eggplant",
+          "name": "Claypot Yu-Xiang Eggplant",
+          "categoryId": "cat-vegetarian",
+          "unitPrice": 20,
+          "quantity": 2,
+          "lineTotal": 40,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-black-garlic-rice",
+          "name": "Aged Black Garlic Fried Rice",
+          "categoryId": "cat-fried-rice",
+          "unitPrice": 22,
+          "quantity": 2,
+          "lineTotal": 44,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-sesame-noodles",
+          "name": "Charred Scallion Sesame Noodles",
+          "categoryId": "cat-noodles",
+          "unitPrice": 22,
+          "quantity": 1,
+          "lineTotal": 22,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 106,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 9.41,
+      "deliveryFee": 0,
+      "totalAmount": 115.41,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1049A",
+        "lastFour": "4349",
+        "paidAt": "2026-12-13T19:45:00.000Z"
+      },
+      "createdAt": "2026-12-13T19:45:00.000Z",
+      "updatedAt": "2026-12-13T19:45:00.000Z"
+    },
+    {
+      "id": "ord-1050",
+      "orderNumber": "QC-1050",
+      "userId": null,
+      "customerName": "Victor Moreau",
+      "customerEmail": "victor.m@example.com",
+      "customerPhone": "+1 (415) 555-0122",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-peking-duck",
+          "name": "Lacquered Heritage Duck",
+          "categoryId": "cat-chef",
+          "unitPrice": 68,
+          "quantity": 1,
+          "lineTotal": 68,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-wagyu-mapo",
+          "name": "A5 Wagyu Mapo Tofu",
+          "categoryId": "cat-beef",
+          "unitPrice": 38,
+          "quantity": 1,
+          "lineTotal": 38,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-short-rib",
+          "name": "Aged Vinegar Charred Short Rib",
+          "categoryId": "cat-beef",
+          "unitPrice": 54,
+          "quantity": 1,
+          "lineTotal": 54,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 160,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 14.2,
+      "deliveryFee": 0,
+      "totalAmount": 174.2,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1050A",
+        "lastFour": "4350",
+        "paidAt": "2026-12-12T20:30:00.000Z"
+      },
+      "createdAt": "2026-12-12T20:30:00.000Z",
+      "updatedAt": "2026-12-12T20:30:00.000Z"
+    },
+    {
+      "id": "ord-1051",
+      "orderNumber": "QC-1051",
+      "userId": null,
+      "customerName": "Elena Rostova",
+      "customerEmail": "elena.r@example.com",
+      "customerPhone": "+1 (415) 555-0181",
+      "fulfillmentType": "pickup",
+      "deliveryAddress": null,
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-tea-chicken",
+          "name": "Longjing Tea-Smoked Chicken",
+          "categoryId": "cat-chicken",
+          "unitPrice": 34,
+          "quantity": 1,
+          "lineTotal": 34,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-golden-fried-rice",
+          "name": "Imperial Golden Wuchang Rice",
+          "categoryId": "cat-fried-rice",
+          "unitPrice": 25,
+          "quantity": 1,
+          "lineTotal": 25,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 59,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 5.24,
+      "deliveryFee": 0,
+      "totalAmount": 64.24,
+      "status": "completed",
+      "payment": {
+        "method": "apple_pay",
+        "status": "paid",
+        "reference": "PAY-1051A",
+        "paidAt": "2026-12-11T18:10:00.000Z"
+      },
+      "createdAt": "2026-12-11T18:10:00.000Z",
+      "updatedAt": "2026-12-11T18:10:00.000Z"
+    },
+    {
+      "id": "ord-1052",
+      "orderNumber": "QC-1052",
+      "userId": null,
+      "customerName": "Owen Gallagher",
+      "customerEmail": "owen.g@example.com",
+      "customerPhone": "+1 (415) 555-0109",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-xlb-crab",
+          "name": "Crab Roe Xiao Long Bao",
+          "categoryId": "cat-dumplings",
+          "unitPrice": 21,
+          "quantity": 3,
+          "lineTotal": 63,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-hot-sour",
+          "name": "Smoked Black Vinegar Soup",
+          "categoryId": "cat-soups",
+          "unitPrice": 18,
+          "quantity": 2,
+          "lineTotal": 36,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 99,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 8.79,
+      "deliveryFee": 0,
+      "totalAmount": 107.79,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1052A",
+        "lastFour": "4352",
+        "paidAt": "2026-12-10T12:50:00.000Z"
+      },
+      "createdAt": "2026-12-10T12:50:00.000Z",
+      "updatedAt": "2026-12-10T12:50:00.000Z"
+    },
+    {
+      "id": "ord-1053",
+      "orderNumber": "QC-1053",
+      "userId": null,
+      "customerName": "Wei-Jun Wu",
+      "customerEmail": "weijun@example.com",
+      "customerPhone": "+1 (415) 555-0148",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-sea-bass",
+          "name": "Steamed Wild Sea Bass",
+          "categoryId": "cat-seafood",
+          "unitPrice": 42,
+          "quantity": 1,
+          "lineTotal": 42,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-drunken-abalone",
+          "name": "Aged Shaoxing Abalone",
+          "categoryId": "cat-starters",
+          "unitPrice": 29,
+          "quantity": 1,
+          "lineTotal": 29,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-matsutake-broth",
+          "name": "Double-Boiled Matsutake Consommé",
+          "categoryId": "cat-soups",
+          "unitPrice": 26,
+          "quantity": 2,
+          "lineTotal": 52,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 123,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 10.92,
+      "deliveryFee": 0,
+      "totalAmount": 133.92,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1053A",
+        "lastFour": "4353",
+        "paidAt": "2026-12-09T19:35:00.000Z"
+      },
+      "createdAt": "2026-12-09T19:35:00.000Z",
+      "updatedAt": "2026-12-09T19:35:00.000Z"
+    },
+    {
+      "id": "ord-1054",
+      "orderNumber": "QC-1054",
+      "userId": null,
+      "customerName": "Camille Laurent",
+      "customerEmail": "camille.l@example.com",
+      "customerPhone": "+1 (415) 555-0177",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-peking-duck",
+          "name": "Lacquered Heritage Duck",
+          "categoryId": "cat-chef",
+          "unitPrice": 68,
+          "quantity": 1,
+          "lineTotal": 68,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-typhoon-prawns",
+          "name": "Typhoon Shelter Tiger Prawns",
+          "categoryId": "cat-seafood",
+          "unitPrice": 36,
+          "quantity": 1,
+          "lineTotal": 36,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 104,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 9.23,
+      "deliveryFee": 0,
+      "totalAmount": 113.23,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1054A",
+        "lastFour": "4354",
+        "paidAt": "2026-12-08T20:05:00.000Z"
+      },
+      "createdAt": "2026-12-08T20:05:00.000Z",
+      "updatedAt": "2026-12-08T20:05:00.000Z"
+    },
+    {
+      "id": "ord-1055",
+      "orderNumber": "QC-1055",
+      "userId": null,
+      "customerName": "Tariq Hassan",
+      "customerEmail": "tariq.h@example.com",
+      "customerPhone": "+1 (415) 555-0162",
+      "fulfillmentType": "pickup",
+      "deliveryAddress": null,
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-wagyu-mapo",
+          "name": "A5 Wagyu Mapo Tofu",
+          "categoryId": "cat-beef",
+          "unitPrice": 38,
+          "quantity": 1,
+          "lineTotal": 38,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-scallion-wonton",
+          "name": "Red Oil Heritage Wontons",
+          "categoryId": "cat-dumplings",
+          "unitPrice": 19,
+          "quantity": 1,
+          "lineTotal": 19,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 57,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 5.06,
+      "deliveryFee": 0,
+      "totalAmount": 62.06,
+      "status": "completed",
+      "payment": {
+        "method": "pay_at_pickup",
+        "status": "paid",
+        "reference": "PAY-1055A",
+        "paidAt": "2026-12-07T13:15:00.000Z"
+      },
+      "createdAt": "2026-12-07T13:15:00.000Z",
+      "updatedAt": "2026-12-07T13:15:00.000Z"
+    },
+    {
+      "id": "ord-1056",
+      "orderNumber": "QC-1056",
+      "userId": null,
+      "customerName": "Sophia Lin",
+      "customerEmail": "sophia.lin@example.com",
+      "customerPhone": "+1 (415) 555-0197",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-lobster-efu",
+          "name": "Ginger-Scallion Lobster Yi Mein",
+          "categoryId": "cat-noodles",
+          "unitPrice": 46,
+          "quantity": 1,
+          "lineTotal": 46,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-osmanthus-jelly",
+          "name": "Osmanthus & Poached Pear Silk",
+          "categoryId": "cat-desserts",
+          "unitPrice": 15,
+          "quantity": 2,
+          "lineTotal": 30,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 76,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 6.74,
+      "deliveryFee": 6,
+      "totalAmount": 88.74,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1056A",
+        "lastFour": "4356",
+        "paidAt": "2026-12-06T19:00:00.000Z"
+      },
+      "createdAt": "2026-12-06T19:00:00.000Z",
+      "updatedAt": "2026-12-06T19:00:00.000Z"
+    },
+    {
+      "id": "ord-1057",
+      "orderNumber": "QC-1057",
+      "userId": null,
+      "customerName": "Lucas Meyer",
+      "customerEmail": "lucas.m@example.com",
+      "customerPhone": "+1 (415) 555-0151",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "540 Clay St, San Francisco, CA 94111",
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-short-rib",
+          "name": "Aged Vinegar Charred Short Rib",
+          "categoryId": "cat-beef",
+          "unitPrice": 54,
+          "quantity": 1,
+          "lineTotal": 54,
+          "selectedOptions": []
+        },
+        {
+          "dishId": "dish-sesame-noodles",
+          "name": "Charred Scallion Sesame Noodles",
+          "categoryId": "cat-noodles",
+          "unitPrice": 22,
+          "quantity": 2,
+          "lineTotal": 44,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 98,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 8.7,
+      "deliveryFee": 0,
+      "totalAmount": 106.7,
+      "status": "completed",
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "PAY-1057A",
+        "lastFour": "4357",
+        "paidAt": "2026-12-05T18:40:00.000Z"
+      },
+      "createdAt": "2026-12-05T18:40:00.000Z",
+      "updatedAt": "2026-12-05T18:40:00.000Z"
+    },
+    {
+      "id": "ord-1058",
+      "orderNumber": "QC-1058",
+      "userId": null,
+      "customerName": "Fiona Grant",
+      "customerEmail": "fiona.g@example.com",
+      "customerPhone": "+1 (415) 555-0185",
+      "fulfillmentType": "pickup",
+      "deliveryAddress": null,
+      "notes": null,
+      "items": [
+        {
+          "dishId": "dish-chongqing-chicken",
+          "name": "Chongqing Aromatic Chili Chicken",
+          "categoryId": "cat-chicken",
+          "unitPrice": 27,
+          "quantity": 1,
+          "lineTotal": 27,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 27,
+      "discountAmount": 0,
+      "couponCode": null,
+      "taxAmount": 2.4,
+      "deliveryFee": 0,
+      "totalAmount": 29.4,
+      "status": "cancelled",
+      "payment": {
+        "method": "card",
+        "status": "refunded",
+        "reference": "PAY-1058A",
+        "lastFour": "4358",
+        "paidAt": "2026-12-05T21:15:00.000Z"
+      },
+      "createdAt": "2026-12-05T21:15:00.000Z",
+      "updatedAt": "2026-12-05T21:15:00.000Z"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-2001",
+      "confirmationCode": "QCR-2001",
+      "userId": "usr-demo-1",
+      "guestName": "Mei-Ling Zhou",
+      "guestEmail": "meiling.zhou@example.com",
+      "guestPhone": "+1 (415) 555-0142",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "guests": 4,
+      "tableId": "tbl-c2",
+      "tableLabel": "C2",
+      "zonePreference": "Courtyard",
+      "occasion": "Anniversary",
+      "specialRequests": "Window seat near the sculpted pine if possible.",
+      "status": "confirmed",
+      "createdAt": "2026-12-16T11:20:00.000Z",
+      "updatedAt": "2026-12-16T11:20:00.000Z"
+    },
+    {
+      "id": "res-2002",
+      "confirmationCode": "QCR-2002",
+      "userId": null,
+      "guestName": "Evelyn Sato",
+      "guestEmail": "evelyn.sato@example.com",
+      "guestPhone": "+1 (415) 555-0161",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "guests": 2,
+      "tableId": "tbl-c1",
+      "tableLabel": "C1",
+      "zonePreference": "Courtyard",
+      "occasion": "Dinner",
+      "specialRequests": "Gluten-free soy sauce preferred.",
+      "status": "confirmed",
+      "createdAt": "2026-12-17T14:10:00.000Z",
+      "updatedAt": "2026-12-17T14:10:00.000Z"
+    },
+    {
+      "id": "res-2003",
+      "confirmationCode": "QCR-2003",
+      "userId": null,
+      "guestName": "Richard Thorne",
+      "guestEmail": "r.thorne@example.com",
+      "guestPhone": "+1 (415) 555-0194",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "guests": 6,
+      "tableId": "tbl-p1",
+      "tableLabel": "Celadon Suite",
+      "zonePreference": "Private Room",
+      "occasion": "Business Hosting",
+      "specialRequests": "Pre-ordering whole lacquered heritage duck.",
+      "status": "pending",
+      "createdAt": "2026-12-17T16:45:00.000Z",
+      "updatedAt": "2026-12-17T16:45:00.000Z"
+    },
+    {
+      "id": "res-2004",
+      "confirmationCode": "QCR-2004",
+      "userId": "usr-demo-2",
+      "guestName": "Julian Vance",
+      "guestEmail": "julian.vance@example.com",
+      "guestPhone": "+1 (415) 555-0188",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "guests": 2,
+      "tableId": "tbl-k1",
+      "tableLabel": "K1",
+      "zonePreference": "Counter",
+      "occasion": "Chef Counter",
+      "specialRequests": "Interested in the seasonal tea pairing.",
+      "status": "confirmed",
+      "createdAt": "2026-12-18T09:15:00.000Z",
+      "updatedAt": "2026-12-18T09:15:00.000Z"
+    },
+    {
+      "id": "res-2005",
+      "confirmationCode": "QCR-2005",
+      "userId": null,
+      "guestName": "Isabella Cruz",
+      "guestEmail": "i.cruz@example.com",
+      "guestPhone": "+1 (415) 555-0136",
+      "date": "2026-12-19",
+      "time": "12:30",
+      "guests": 4,
+      "tableId": "tbl-m2",
+      "tableLabel": "M2",
+      "zonePreference": "Main Hall",
+      "occasion": "Lunch Salon",
+      "specialRequests": null,
+      "status": "confirmed",
+      "createdAt": "2026-12-18T10:05:00.000Z",
+      "updatedAt": "2026-12-18T10:05:00.000Z"
+    },
+    {
+      "id": "res-2006",
+      "confirmationCode": "QCR-2006",
+      "userId": null,
+      "guestName": "Benjamin Kuo",
+      "guestEmail": "b.kuo@example.com",
+      "guestPhone": "+1 (415) 555-0124",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "guests": 8,
+      "tableId": "tbl-p2",
+      "tableLabel": "Pine Pavilion",
+      "zonePreference": "Private Room",
+      "occasion": "Birthday Dinner",
+      "specialRequests": "Osmanthus dessert presentation for the table.",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T18:00:00.000Z",
+      "updatedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "id": "res-2007",
+      "confirmationCode": "QCR-2007",
+      "userId": null,
+      "guestName": "Olivia Park",
+      "guestEmail": "olivia.p@example.com",
+      "guestPhone": "+1 (415) 555-0170",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "guests": 2,
+      "tableId": "tbl-m1",
+      "tableLabel": "M1",
+      "zonePreference": "Main Hall",
+      "occasion": "Dinner",
+      "specialRequests": null,
+      "status": "completed",
+      "createdAt": "2026-12-14T10:30:00.000Z",
+      "updatedAt": "2026-12-17T21:10:00.000Z"
+    },
+    {
+      "id": "res-2008",
+      "confirmationCode": "QCR-2008",
+      "userId": null,
+      "guestName": "Nathaniel Brooks",
+      "guestEmail": "n.brooks@example.com",
+      "guestPhone": "+1 (415) 555-0149",
+      "date": "2026-12-21",
+      "time": "18:00",
+      "guests": 4,
+      "tableId": "tbl-c3",
+      "tableLabel": "C3",
+      "zonePreference": "Courtyard",
+      "occasion": "Twilight Tasting",
+      "specialRequests": null,
+      "status": "pending",
+      "createdAt": "2026-12-18T08:25:00.000Z",
+      "updatedAt": "2026-12-18T08:25:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "CELADON15",
+      "title": "Welcome Privilege",
+      "description": "15% off your online order above $60.",
+      "discountType": "percentage",
+      "discountValue": 15,
+      "minOrderAmount": 60,
+      "maxUses": 200,
+      "usedCount": 28,
+      "active": true,
+      "expiresAt": "2027-04-17",
+      "createdAt": "2026-11-18T19:00:00.000Z"
+    },
+    {
+      "id": "cpn-2",
+      "code": "HARVEST10",
+      "title": "Seasonal Table Credit",
+      "description": "$10 off orders over $45 celebrating autumn matsutake.",
+      "discountType": "fixed",
+      "discountValue": 10,
+      "minOrderAmount": 45,
+      "maxUses": 150,
+      "usedCount": 41,
+      "active": true,
+      "expiresAt": "2027-02-16",
+      "createdAt": "2026-11-23T19:00:00.000Z"
+    },
+    {
+      "id": "cpn-3",
+      "code": "FIRSTTEA",
+      "title": "Complimentary Tea Pairing",
+      "description": "$12 credit toward any order with high-mountain oolong.",
+      "discountType": "fixed",
+      "discountValue": 12,
+      "minOrderAmount": 55,
+      "maxUses": 100,
+      "usedCount": 19,
+      "active": true,
+      "expiresAt": "2027-03-18",
+      "createdAt": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "id": "cpn-4",
+      "code": "AUTUMN20",
+      "title": "Private Banquet Savings",
+      "description": "20% off family-style feast orders over $140.",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "minOrderAmount": 140,
+      "maxUses": 80,
+      "usedCount": 11,
+      "active": true,
+      "expiresAt": "2027-02-01",
+      "createdAt": "2026-12-04T19:00:00.000Z"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo-1",
+      "title": "Autumn Matsutake & Hairy Crab Season",
+      "subtitle": "Limited daily service sourced from Yunnan highlands and coastal fishermen.",
+      "ctaLabel": "Explore Seasonal Menu",
+      "couponCode": "HARVEST10",
+      "targetView": "menu",
+      "active": true,
+      "accentTone": "jade",
+      "createdAt": "2026-12-03T19:00:00.000Z"
+    },
+    {
+      "id": "promo-2",
+      "title": "Twilight Courtyard Tasting",
+      "subtitle": "Seven-course pairing served nightly between 5:00 PM and 7:30 PM.",
+      "ctaLabel": "Reserve a Table",
+      "couponCode": null,
+      "targetView": "reservations",
+      "active": true,
+      "accentTone": "copper",
+      "createdAt": "2026-12-08T19:00:00.000Z"
+    },
+    {
+      "id": "promo-3",
+      "title": "First Online Order — 15% Off",
+      "subtitle": "Use code CELADON15 on orders over $60 for delivery or pickup.",
+      "ctaLabel": "Order Online",
+      "couponCode": "CELADON15",
+      "targetView": "menu",
+      "active": true,
+      "accentTone": "brass",
+      "createdAt": "2026-12-11T19:00:00.000Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "author": "Adrian Mercer",
+      "role": "Senior Dining Critic",
+      "publication": "Pacific Table Quarterly",
+      "quote": "Qingci achieves what few contemporary kitchens dare: whispering elegance in every ceramic detail while delivering ferocious, unmistakable wok-hei depth.",
+      "date": "November 2026"
+    },
+    {
+      "id": "test-2",
+      "author": "Dr. Grace Okafor",
+      "role": "Architectural Historian",
+      "publication": "Monograph Review",
+      "quote": "Dining in the courtyard as daylight transitions from celadon mist into warm plum dusk feels like sitting inside a living ink painting.",
+      "date": "October 2026"
+    },
+    {
+      "id": "test-3",
+      "author": "Kenji Watanabe",
+      "role": "Master Tea Sommelier",
+      "publication": "Leaf & Kiln Journal",
+      "quote": "The pairing of smoked Alishan oolong with 48-hour lacquered duck is one of the finest beverage harmonies I have encountered on the West Coast.",
+      "date": "September 2026"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "How should I reserve the Lacquered Heritage Duck?",
+      "answer": "A limited number of whole and half ducks are roasted each service. You may note your duck request in your reservation, and we also offer it for scheduled pickup and delivery.",
+      "category": "Dining"
+    },
+    {
+      "id": "faq-2",
+      "question": "Do you accommodate vegetarian, vegan, and gluten-free guests?",
+      "answer": "Yes. We maintain dedicated gluten-free tamari broths, plant-based mushroom consommé, and an entire Vegetarian Collection clearly marked across our digital menu.",
+      "category": "Dietary"
+    },
+    {
+      "id": "faq-3",
+      "question": "How do your time-based dining moods work?",
+      "answer": "In the physical courtyard and across this digital experience, light, tea selections, and plating evolve across Morning, Afternoon, Evening, and Night. You may let the site sync automatically or preview any time of day manually.",
+      "category": "Dining"
+    },
+    {
+      "id": "faq-4",
+      "question": "What is the minimum order for complimentary delivery?",
+      "answer": "Orders of $85 or more before tax qualify for complimentary white-glove courier delivery within our San Francisco service zone. Pickup orders carry no service fee.",
+      "category": "Ordering"
+    },
+    {
+      "id": "faq-5",
+      "question": "Can we book the Celadon Suite or Pine Pavilion privately?",
+      "answer": "Our two private rooms seat 8 and 10 guests respectively. Select Private Room when making a reservation online or contact our concierge for custom multi-course menus.",
+      "category": "Private Events"
+    }
+  ],
+  "counters": {
+    "orderNumber": 1059,
+    "reservationCode": 2009
+  },
+  "staffUsers": [],
+  "rolePermissions": {
+    "super_admin": [
+      "dashboard:view",
+      "analytics:view",
+      "orders:manage",
+      "kitchen:manage",
+      "reservations:manage",
+      "menu:manage",
+      "inventory:manage",
+      "customers:manage",
+      "marketing:manage",
+      "cms:edit",
+      "cms:publish",
+      "design:manage",
+      "finance:manage",
+      "settings:manage",
+      "roles:manage"
+    ],
+    "restaurant_manager": [
+      "dashboard:view",
+      "analytics:view",
+      "orders:manage",
+      "kitchen:manage",
+      "reservations:manage",
+      "menu:manage",
+      "inventory:manage",
+      "customers:manage",
+      "marketing:manage",
+      "cms:edit",
+      "finance:manage"
+    ],
+    "order_manager": [
+      "dashboard:view",
+      "orders:manage",
+      "kitchen:manage",
+      "reservations:manage",
+      "customers:manage"
+    ],
+    "kitchen_staff": [
+      "dashboard:view",
+      "kitchen:manage",
+      "inventory:manage"
+    ],
+    "marketing_manager": [
+      "dashboard:view",
+      "analytics:view",
+      "customers:manage",
+      "marketing:manage",
+      "cms:edit"
+    ],
+    "content_editor": [
+      "dashboard:view",
+      "cms:edit",
+      "cms:publish",
+      "design:manage",
+      "menu:manage"
+    ],
+    "financial_manager": [
+      "dashboard:view",
+      "analytics:view",
+      "finance:manage",
+      "orders:manage"
+    ]
+  },
+  "cmsPublished": {
+    "homepageSections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "title": "Morning steam, glazed porcelain, and quiet light.",
+        "subtitle": "Contemporary Chinese Gastronomy & Tea Salon",
+        "description": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light, Qingci pairs heritage Chinese flame cooking with single-origin tea service.",
+        "ctaLabel": "Reserve a Table",
+        "ctaTarget": "reservations",
+        "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "layout": "split",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "sec-categories",
+        "type": "food_categories",
+        "title": "Explore by circular medallion",
+        "subtitle": "01. Twelve Culinary Chapters",
+        "description": "Browse twenty-four handcrafted dishes grouped across regional Chinese techniques.",
+        "ctaLabel": "Open Full Menu",
+        "ctaTarget": "menu",
+        "layout": "radial",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 2
+      },
+      {
+        "id": "sec-signature",
+        "type": "signature_collection",
+        "title": "Dishes sculpted by smoke, silence, and patience.",
+        "subtitle": "02. Chef's Signature Collection",
+        "description": "Expand flavor notes or tap any plate for custom options.",
+        "ctaLabel": "View Signature Menu",
+        "ctaTarget": "menu",
+        "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "layout": "grid",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 3
+      },
+      {
+        "id": "sec-story",
+        "type": "restaurant_story",
+        "title": "Everything orbits around heat, time, and vessel.",
+        "subtitle": "03. Six Pillars of Craft",
+        "description": "Select any orbital medallion to inspect the technique anchoring our kitchen.",
+        "ctaLabel": "Read Our Story",
+        "ctaTarget": "story",
+        "layout": "radial",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 4
+      },
+      {
+        "id": "sec-featured",
+        "type": "featured_dishes",
+        "title": "Seven ways to experience Qingci",
+        "subtitle": "04. Dining & Hospitality Modes",
+        "description": "From our 8-seat live hearth counter to linen-wrapped courier delivery.",
+        "ctaLabel": "Book Experience",
+        "ctaTarget": "reservations",
+        "layout": "grid",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 5
+      },
+      {
+        "id": "sec-promo",
+        "type": "promo_banner",
+        "title": "Curated offers for the season",
+        "subtitle": "05. Seasonal Privileges",
+        "description": "Use seasonal privileges on dinner pickups, lunch collections, and tasting flights.",
+        "ctaLabel": "View All Privileges",
+        "ctaTarget": "gallery",
+        "layout": "grid",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 6
+      },
+      {
+        "id": "sec-gallery",
+        "type": "gallery",
+        "title": "Light is our quietest ingredient.",
+        "subtitle": "Architectural Sanctuary",
+        "description": "Experience how our courtyard shifts from bright celadon morning tea to deep midnight jade dining.",
+        "ctaLabel": "Book the Courtyard",
+        "ctaTarget": "reservations",
+        "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "layout": "centered",
+        "backgroundStyle": "surface",
+        "visible": true,
+        "sortOrder": 7
+      },
+      {
+        "id": "sec-chef",
+        "type": "chef_intro",
+        "title": "Hands behind the flame and glaze",
+        "subtitle": "07. The Culinary Brigade",
+        "description": "Executive Chef Lin Wei, Dim Sum Master Zhao Ming, and Tea Director Mei Chen.",
+        "ctaLabel": "Full Story & Lineage",
+        "ctaTarget": "story",
+        "imageUrl": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+        "layout": "grid",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 8
+      },
+      {
+        "id": "sec-testimonials",
+        "type": "testimonials",
+        "title": "Reflections from the table",
+        "subtitle": "08. Critical Notes & Verified Diners",
+        "description": "Voices from critics, historians, and returning courtyard guests.",
+        "ctaLabel": "Reserve Tonight",
+        "ctaTarget": "reservations",
+        "layout": "grid",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 9
+      },
+      {
+        "id": "sec-reservations",
+        "type": "reservations",
+        "title": "Reserve beneath the cedar lanterns.",
+        "subtitle": "Evening Table Allocation · Instant Confirmation",
+        "description": "Tables release 30 days ahead across our Pine Courtyard, Hearth Counter, and private suites.",
+        "ctaLabel": "Book a Table Now",
+        "ctaTarget": "reservations",
+        "layout": "split",
+        "backgroundStyle": "surface",
+        "visible": true,
+        "sortOrder": 10
+      },
+      {
+        "id": "sec-newsletter",
+        "type": "newsletter",
+        "title": "Seasonal menu dispatches",
+        "subtitle": "The Celadon Letter",
+        "description": "Receive early seating invitations, new mountain tea harvests, and seasonal tasting menus.",
+        "ctaLabel": "Subscribe",
+        "ctaTarget": "account",
+        "layout": "centered",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 11
+      },
+      {
+        "id": "sec-contact",
+        "type": "contact",
+        "title": "Guidance before your visit",
+        "subtitle": "09. Visit Qingci",
+        "description": "Location details, service hours, and answers to common dining questions.",
+        "ctaLabel": "Reserve a Table",
+        "ctaTarget": "reservations",
+        "layout": "split",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 12
+      }
+    ],
+    "pages": [
+      {
+        "id": "pg-home",
+        "slug": "home",
+        "title": "Home",
+        "metaDescription": "Qingci contemporary Chinese dining and single-origin tea salon in San Francisco.",
+        "seoKeywords": "chinese restaurant, fine dining, dim sum, tea salon, san francisco",
+        "heading": "Morning steam, glazed porcelain, and quiet light.",
+        "body": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light.",
+        "heroImageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-about",
+        "slug": "story",
+        "title": "Our Story",
+        "metaDescription": "Meet Executive Chef Lin Wei and explore the Song celadon heritage behind Qingci.",
+        "seoKeywords": "chef lin wei, chinese culinary philosophy, tea program",
+        "heading": "Crafted in the rhythm of kiln, flame, and daylight.",
+        "body": "Qingci takes its name from luminous pale-green celadon glazes prized for quiet proportion and warmth.",
+        "heroImageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "layout": "editorial",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-menu",
+        "slug": "menu",
+        "title": "Dining Menu",
+        "metaDescription": "Explore twelve chapters of regional Chinese dishes, dumplings, roasts, and tea.",
+        "seoKeywords": "menu, xiao long bao, mapo tofu, peking duck, oolong tea",
+        "heading": "The Dining Menu",
+        "body": "Twenty-four dishes crafted to order across twelve regional chapters.",
+        "heroImageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-food-details",
+        "slug": "food-details",
+        "title": "Dish Details",
+        "metaDescription": "Ingredients, customization choices, spice guidance, and chef notes.",
+        "seoKeywords": "dish details, allergens, dietary options",
+        "heading": "Culinary Provenance & Customization",
+        "body": "Every dish displays preparation technique, flavor architecture, dietary tags, and spice balance.",
+        "layout": "editorial",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-gallery",
+        "slug": "gallery",
+        "title": "Gallery & Offers",
+        "metaDescription": "Photography monograph of Qingci plates, architecture, and seasonal offers.",
+        "seoKeywords": "restaurant gallery, interior design, dining offers",
+        "heading": "Atmosphere & Plates",
+        "body": "Visual monograph responding live to our four daily time-based lighting palettes.",
+        "heroImageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-reservations",
+        "slug": "reservations",
+        "title": "Reservations",
+        "metaDescription": "Book your table in the Pine Courtyard, Hearth Counter, or Celadon Private Suites.",
+        "seoKeywords": "reservations, private dining, book table san francisco",
+        "heading": "Reserve a Table",
+        "body": "Instant table allocation across courtyard, counter, main hall, and private dining rooms.",
+        "layout": "editorial",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-offers",
+        "slug": "offers",
+        "title": "Special Offers",
+        "metaDescription": "Seasonal privileges, lunch sets, and complimentary mountain tea flights.",
+        "seoKeywords": "coupons, discounts, restaurant promotions",
+        "heading": "Seasonal Privileges",
+        "body": "Curated seasonal codes redeemable across pickup, delivery, and courtyard bookings.",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-contact",
+        "slug": "contact",
+        "title": "Contact & Visit",
+        "metaDescription": "Address, opening hours, private event inquiries, and concierge line.",
+        "seoKeywords": "location, hours, contact qingci",
+        "heading": "Visit Qingci",
+        "body": "818 Jackson Courtyard, San Francisco, CA 94133.",
+        "layout": "compact",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-faq",
+        "slug": "faq",
+        "title": "FAQ",
+        "metaDescription": "Answers on duck pre-orders, dietary options, delivery radius, and private suites.",
+        "seoKeywords": "faq, dietary, delivery, private events",
+        "heading": "Frequently Asked Questions",
+        "body": "Guidance before your dine-in visit or courier order.",
+        "layout": "compact",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      }
+    ],
+    "header": {
+      "brandName": "Qingci",
+      "tagline": "青瓷灶 · Tea & Hearth",
+      "ctaLabel": "Reserve",
+      "sticky": true,
+      "showLanguageToggle": true,
+      "showThemeSelector": true,
+      "showSearch": true,
+      "showMegaMenu": true,
+      "visible": true,
+      "navItems": [
+        {
+          "id": "nav-home",
+          "label": "Home",
+          "zhLabel": "首页",
+          "target": "home",
+          "visible": true,
+          "sortOrder": 1
+        },
+        {
+          "id": "nav-story",
+          "label": "Our Story",
+          "zhLabel": "故事",
+          "target": "story",
+          "visible": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "nav-menu",
+          "label": "Menu",
+          "zhLabel": "菜单",
+          "target": "menu",
+          "visible": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "nav-gallery",
+          "label": "Gallery",
+          "zhLabel": "画廊",
+          "target": "gallery",
+          "visible": true,
+          "sortOrder": 4
+        },
+        {
+          "id": "nav-offers",
+          "label": "Offers",
+          "zhLabel": "礼遇",
+          "target": "gallery",
+          "scrollSection": "offers",
+          "visible": true,
+          "sortOrder": 5
+        },
+        {
+          "id": "nav-contact",
+          "label": "Contact",
+          "zhLabel": "联系",
+          "target": "home",
+          "scrollSection": "visit",
+          "visible": true,
+          "sortOrder": 6
+        }
+      ]
+    },
+    "footer": {
+      "logoName": "Qingci",
+      "description": "Contemporary Chinese Gastronomy & Tea Salon in San Francisco.",
+      "copyright": "© 2026 Qingci Dining. All rights reserved.",
+      "showNewsletter": true,
+      "showPaymentIcons": true,
+      "socialInstagram": "@qingci.dining",
+      "socialWechat": "QingciSF",
+      "columns": [
+        {
+          "id": "col-explore",
+          "heading": "Explore",
+          "links": [
+            {
+              "label": "Dining Menu",
+              "target": "menu"
+            },
+            {
+              "label": "Table Reservations",
+              "target": "reservations"
+            },
+            {
+              "label": "Our Story & Brigade",
+              "target": "story"
+            },
+            {
+              "label": "Gallery & Offers",
+              "target": "gallery"
+            }
+          ]
+        },
+        {
+          "id": "col-guest",
+          "heading": "Guest Services",
+          "links": [
+            {
+              "label": "Customer Account",
+              "target": "account"
+            },
+            {
+              "label": "Private Dining",
+              "target": "reservations"
+            },
+            {
+              "label": "Seasonal Privileges",
+              "target": "gallery"
+            }
+          ]
+        }
+      ]
+    },
+    "popup": {
+      "enabled": false,
+      "title": "Welcome to the Autumn Tea Salon",
+      "message": "Enjoy 15% off your first online pickup or courier order with code CELADON15.",
+      "couponCode": "CELADON15",
+      "ctaLabel": "Explore Menu",
+      "ctaTarget": "menu",
+      "delaySeconds": 4
+    },
+    "seo": {
+      "siteTitle": "Qingci — Contemporary Chinese Gastronomy & Tea Salon",
+      "metaDescription": "A Song-celadon inspired contemporary Chinese restaurant with dynamic four-period lighting, online ordering, and courtyard reservations.",
+      "ogImage": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "keywords": "Qingci, Chinese restaurant, fine dining, dim sum, xiao long bao, tea salon, San Francisco",
+      "robotsIndex": true
+    },
+    "mediaLibrary": [
+      {
+        "id": "med-1",
+        "name": "Celadon Heritage Duck",
+        "url": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-2",
+        "name": "Xiao Long Bao Steam",
+        "url": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-3",
+        "name": "Wagyu Mapo Tofu",
+        "url": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-4",
+        "name": "Wok Scallion Noodles",
+        "url": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-5",
+        "name": "Pine Courtyard Interior",
+        "url": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "category": "interior",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-6",
+        "name": "Chef Lin Wei Portrait",
+        "url": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+        "category": "team",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      }
+    ]
+  },
+  "cmsDraft": {
+    "homepageSections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "title": "Morning steam, glazed porcelain, and quiet light.",
+        "subtitle": "Contemporary Chinese Gastronomy & Tea Salon",
+        "description": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light, Qingci pairs heritage Chinese flame cooking with single-origin tea service.",
+        "ctaLabel": "Reserve a Table",
+        "ctaTarget": "reservations",
+        "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "layout": "split",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 1
+      },
+      {
+        "id": "sec-categories",
+        "type": "food_categories",
+        "title": "Explore by circular medallion",
+        "subtitle": "01. Twelve Culinary Chapters",
+        "description": "Browse twenty-four handcrafted dishes grouped across regional Chinese techniques.",
+        "ctaLabel": "Open Full Menu",
+        "ctaTarget": "menu",
+        "layout": "radial",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 2
+      },
+      {
+        "id": "sec-signature",
+        "type": "signature_collection",
+        "title": "Dishes sculpted by smoke, silence, and patience.",
+        "subtitle": "02. Chef's Signature Collection",
+        "description": "Expand flavor notes or tap any plate for custom options.",
+        "ctaLabel": "View Signature Menu",
+        "ctaTarget": "menu",
+        "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "layout": "grid",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 3
+      },
+      {
+        "id": "sec-story",
+        "type": "restaurant_story",
+        "title": "Everything orbits around heat, time, and vessel.",
+        "subtitle": "03. Six Pillars of Craft",
+        "description": "Select any orbital medallion to inspect the technique anchoring our kitchen.",
+        "ctaLabel": "Read Our Story",
+        "ctaTarget": "story",
+        "layout": "radial",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 4
+      },
+      {
+        "id": "sec-featured",
+        "type": "featured_dishes",
+        "title": "Seven ways to experience Qingci",
+        "subtitle": "04. Dining & Hospitality Modes",
+        "description": "From our 8-seat live hearth counter to linen-wrapped courier delivery.",
+        "ctaLabel": "Book Experience",
+        "ctaTarget": "reservations",
+        "layout": "grid",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 5
+      },
+      {
+        "id": "sec-promo",
+        "type": "promo_banner",
+        "title": "Curated offers for the season",
+        "subtitle": "05. Seasonal Privileges",
+        "description": "Use seasonal privileges on dinner pickups, lunch collections, and tasting flights.",
+        "ctaLabel": "View All Privileges",
+        "ctaTarget": "gallery",
+        "layout": "grid",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 6
+      },
+      {
+        "id": "sec-gallery",
+        "type": "gallery",
+        "title": "Light is our quietest ingredient.",
+        "subtitle": "Architectural Sanctuary",
+        "description": "Experience how our courtyard shifts from bright celadon morning tea to deep midnight jade dining.",
+        "ctaLabel": "Book the Courtyard",
+        "ctaTarget": "reservations",
+        "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "layout": "centered",
+        "backgroundStyle": "surface",
+        "visible": true,
+        "sortOrder": 7
+      },
+      {
+        "id": "sec-chef",
+        "type": "chef_intro",
+        "title": "Hands behind the flame and glaze",
+        "subtitle": "07. The Culinary Brigade",
+        "description": "Executive Chef Lin Wei, Dim Sum Master Zhao Ming, and Tea Director Mei Chen.",
+        "ctaLabel": "Full Story & Lineage",
+        "ctaTarget": "story",
+        "imageUrl": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+        "layout": "grid",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 8
+      },
+      {
+        "id": "sec-testimonials",
+        "type": "testimonials",
+        "title": "Reflections from the table",
+        "subtitle": "08. Critical Notes & Verified Diners",
+        "description": "Voices from critics, historians, and returning courtyard guests.",
+        "ctaLabel": "Reserve Tonight",
+        "ctaTarget": "reservations",
+        "layout": "grid",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 9
+      },
+      {
+        "id": "sec-reservations",
+        "type": "reservations",
+        "title": "Reserve beneath the cedar lanterns.",
+        "subtitle": "Evening Table Allocation · Instant Confirmation",
+        "description": "Tables release 30 days ahead across our Pine Courtyard, Hearth Counter, and private suites.",
+        "ctaLabel": "Book a Table Now",
+        "ctaTarget": "reservations",
+        "layout": "split",
+        "backgroundStyle": "surface",
+        "visible": true,
+        "sortOrder": 10
+      },
+      {
+        "id": "sec-newsletter",
+        "type": "newsletter",
+        "title": "Seasonal menu dispatches",
+        "subtitle": "The Celadon Letter",
+        "description": "Receive early seating invitations, new mountain tea harvests, and seasonal tasting menus.",
+        "ctaLabel": "Subscribe",
+        "ctaTarget": "account",
+        "layout": "centered",
+        "backgroundStyle": "alt",
+        "visible": true,
+        "sortOrder": 11
+      },
+      {
+        "id": "sec-contact",
+        "type": "contact",
+        "title": "Guidance before your visit",
+        "subtitle": "09. Visit Qingci",
+        "description": "Location details, service hours, and answers to common dining questions.",
+        "ctaLabel": "Reserve a Table",
+        "ctaTarget": "reservations",
+        "layout": "split",
+        "backgroundStyle": "default",
+        "visible": true,
+        "sortOrder": 12
+      }
+    ],
+    "pages": [
+      {
+        "id": "pg-home",
+        "slug": "home",
+        "title": "Home",
+        "metaDescription": "Qingci contemporary Chinese dining and single-origin tea salon in San Francisco.",
+        "seoKeywords": "chinese restaurant, fine dining, dim sum, tea salon, san francisco",
+        "heading": "Morning steam, glazed porcelain, and quiet light.",
+        "body": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light.",
+        "heroImageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-about",
+        "slug": "story",
+        "title": "Our Story",
+        "metaDescription": "Meet Executive Chef Lin Wei and explore the Song celadon heritage behind Qingci.",
+        "seoKeywords": "chef lin wei, chinese culinary philosophy, tea program",
+        "heading": "Crafted in the rhythm of kiln, flame, and daylight.",
+        "body": "Qingci takes its name from luminous pale-green celadon glazes prized for quiet proportion and warmth.",
+        "heroImageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "layout": "editorial",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-menu",
+        "slug": "menu",
+        "title": "Dining Menu",
+        "metaDescription": "Explore twelve chapters of regional Chinese dishes, dumplings, roasts, and tea.",
+        "seoKeywords": "menu, xiao long bao, mapo tofu, peking duck, oolong tea",
+        "heading": "The Dining Menu",
+        "body": "Twenty-four dishes crafted to order across twelve regional chapters.",
+        "heroImageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-food-details",
+        "slug": "food-details",
+        "title": "Dish Details",
+        "metaDescription": "Ingredients, customization choices, spice guidance, and chef notes.",
+        "seoKeywords": "dish details, allergens, dietary options",
+        "heading": "Culinary Provenance & Customization",
+        "body": "Every dish displays preparation technique, flavor architecture, dietary tags, and spice balance.",
+        "layout": "editorial",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-gallery",
+        "slug": "gallery",
+        "title": "Gallery & Offers",
+        "metaDescription": "Photography monograph of Qingci plates, architecture, and seasonal offers.",
+        "seoKeywords": "restaurant gallery, interior design, dining offers",
+        "heading": "Atmosphere & Plates",
+        "body": "Visual monograph responding live to our four daily time-based lighting palettes.",
+        "heroImageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-reservations",
+        "slug": "reservations",
+        "title": "Reservations",
+        "metaDescription": "Book your table in the Pine Courtyard, Hearth Counter, or Celadon Private Suites.",
+        "seoKeywords": "reservations, private dining, book table san francisco",
+        "heading": "Reserve a Table",
+        "body": "Instant table allocation across courtyard, counter, main hall, and private dining rooms.",
+        "layout": "editorial",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-offers",
+        "slug": "offers",
+        "title": "Special Offers",
+        "metaDescription": "Seasonal privileges, lunch sets, and complimentary mountain tea flights.",
+        "seoKeywords": "coupons, discounts, restaurant promotions",
+        "heading": "Seasonal Privileges",
+        "body": "Curated seasonal codes redeemable across pickup, delivery, and courtyard bookings.",
+        "layout": "circular",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-contact",
+        "slug": "contact",
+        "title": "Contact & Visit",
+        "metaDescription": "Address, opening hours, private event inquiries, and concierge line.",
+        "seoKeywords": "location, hours, contact qingci",
+        "heading": "Visit Qingci",
+        "body": "818 Jackson Courtyard, San Francisco, CA 94133.",
+        "layout": "compact",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "pg-faq",
+        "slug": "faq",
+        "title": "FAQ",
+        "metaDescription": "Answers on duck pre-orders, dietary options, delivery radius, and private suites.",
+        "seoKeywords": "faq, dietary, delivery, private events",
+        "heading": "Frequently Asked Questions",
+        "body": "Guidance before your dine-in visit or courier order.",
+        "layout": "compact",
+        "visible": true,
+        "published": true,
+        "isSystem": true,
+        "updatedAt": "2026-12-18T17:10:49.177Z"
+      }
+    ],
+    "header": {
+      "brandName": "Qingci",
+      "tagline": "青瓷灶 · Tea & Hearth",
+      "ctaLabel": "Reserve",
+      "sticky": true,
+      "showLanguageToggle": true,
+      "showThemeSelector": true,
+      "showSearch": true,
+      "showMegaMenu": true,
+      "visible": true,
+      "navItems": [
+        {
+          "id": "nav-home",
+          "label": "Home",
+          "zhLabel": "首页",
+          "target": "home",
+          "visible": true,
+          "sortOrder": 1
+        },
+        {
+          "id": "nav-story",
+          "label": "Our Story",
+          "zhLabel": "故事",
+          "target": "story",
+          "visible": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "nav-menu",
+          "label": "Menu",
+          "zhLabel": "菜单",
+          "target": "menu",
+          "visible": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "nav-gallery",
+          "label": "Gallery",
+          "zhLabel": "画廊",
+          "target": "gallery",
+          "visible": true,
+          "sortOrder": 4
+        },
+        {
+          "id": "nav-offers",
+          "label": "Offers",
+          "zhLabel": "礼遇",
+          "target": "gallery",
+          "scrollSection": "offers",
+          "visible": true,
+          "sortOrder": 5
+        },
+        {
+          "id": "nav-contact",
+          "label": "Contact",
+          "zhLabel": "联系",
+          "target": "home",
+          "scrollSection": "visit",
+          "visible": true,
+          "sortOrder": 6
+        }
+      ]
+    },
+    "footer": {
+      "logoName": "Qingci",
+      "description": "Contemporary Chinese Gastronomy & Tea Salon in San Francisco.",
+      "copyright": "© 2026 Qingci Dining. All rights reserved.",
+      "showNewsletter": true,
+      "showPaymentIcons": true,
+      "socialInstagram": "@qingci.dining",
+      "socialWechat": "QingciSF",
+      "columns": [
+        {
+          "id": "col-explore",
+          "heading": "Explore",
+          "links": [
+            {
+              "label": "Dining Menu",
+              "target": "menu"
+            },
+            {
+              "label": "Table Reservations",
+              "target": "reservations"
+            },
+            {
+              "label": "Our Story & Brigade",
+              "target": "story"
+            },
+            {
+              "label": "Gallery & Offers",
+              "target": "gallery"
+            }
+          ]
+        },
+        {
+          "id": "col-guest",
+          "heading": "Guest Services",
+          "links": [
+            {
+              "label": "Customer Account",
+              "target": "account"
+            },
+            {
+              "label": "Private Dining",
+              "target": "reservations"
+            },
+            {
+              "label": "Seasonal Privileges",
+              "target": "gallery"
+            }
+          ]
+        }
+      ]
+    },
+    "popup": {
+      "enabled": false,
+      "title": "Welcome to the Autumn Tea Salon",
+      "message": "Enjoy 15% off your first online pickup or courier order with code CELADON15.",
+      "couponCode": "CELADON15",
+      "ctaLabel": "Explore Menu",
+      "ctaTarget": "menu",
+      "delaySeconds": 4
+    },
+    "seo": {
+      "siteTitle": "Qingci — Contemporary Chinese Gastronomy & Tea Salon",
+      "metaDescription": "A Song-celadon inspired contemporary Chinese restaurant with dynamic four-period lighting, online ordering, and courtyard reservations.",
+      "ogImage": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+      "keywords": "Qingci, Chinese restaurant, fine dining, dim sum, xiao long bao, tea salon, San Francisco",
+      "robotsIndex": true
+    },
+    "mediaLibrary": [
+      {
+        "id": "med-1",
+        "name": "Celadon Heritage Duck",
+        "url": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-2",
+        "name": "Xiao Long Bao Steam",
+        "url": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-3",
+        "name": "Wagyu Mapo Tofu",
+        "url": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-4",
+        "name": "Wok Scallion Noodles",
+        "url": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+        "category": "dishes",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-5",
+        "name": "Pine Courtyard Interior",
+        "url": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+        "category": "interior",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      },
+      {
+        "id": "med-6",
+        "name": "Chef Lin Wei Portrait",
+        "url": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+        "category": "team",
+        "uploadedAt": "2026-12-18T17:10:49.177Z"
+      }
+    ]
+  },
+  "cmsVersions": [
+    {
+      "id": "ver-initial",
+      "label": "Initial Published Release",
+      "author": "System",
+      "createdAt": "2026-12-18T17:10:49.177Z",
+      "snapshot": {
+        "homepageSections": [
+          {
+            "id": "sec-hero",
+            "type": "hero",
+            "title": "Morning steam, glazed porcelain, and quiet light.",
+            "subtitle": "Contemporary Chinese Gastronomy & Tea Salon",
+            "description": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light, Qingci pairs heritage Chinese flame cooking with single-origin tea service.",
+            "ctaLabel": "Reserve a Table",
+            "ctaTarget": "reservations",
+            "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+            "layout": "split",
+            "backgroundStyle": "default",
+            "visible": true,
+            "sortOrder": 1
+          },
+          {
+            "id": "sec-categories",
+            "type": "food_categories",
+            "title": "Explore by circular medallion",
+            "subtitle": "01. Twelve Culinary Chapters",
+            "description": "Browse twenty-four handcrafted dishes grouped across regional Chinese techniques.",
+            "ctaLabel": "Open Full Menu",
+            "ctaTarget": "menu",
+            "layout": "radial",
+            "backgroundStyle": "default",
+            "visible": true,
+            "sortOrder": 2
+          },
+          {
+            "id": "sec-signature",
+            "type": "signature_collection",
+            "title": "Dishes sculpted by smoke, silence, and patience.",
+            "subtitle": "02. Chef's Signature Collection",
+            "description": "Expand flavor notes or tap any plate for custom options.",
+            "ctaLabel": "View Signature Menu",
+            "ctaTarget": "menu",
+            "imageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+            "layout": "grid",
+            "backgroundStyle": "default",
+            "visible": true,
+            "sortOrder": 3
+          },
+          {
+            "id": "sec-story",
+            "type": "restaurant_story",
+            "title": "Everything orbits around heat, time, and vessel.",
+            "subtitle": "03. Six Pillars of Craft",
+            "description": "Select any orbital medallion to inspect the technique anchoring our kitchen.",
+            "ctaLabel": "Read Our Story",
+            "ctaTarget": "story",
+            "layout": "radial",
+            "backgroundStyle": "alt",
+            "visible": true,
+            "sortOrder": 4
+          },
+          {
+            "id": "sec-featured",
+            "type": "featured_dishes",
+            "title": "Seven ways to experience Qingci",
+            "subtitle": "04. Dining & Hospitality Modes",
+            "description": "From our 8-seat live hearth counter to linen-wrapped courier delivery.",
+            "ctaLabel": "Book Experience",
+            "ctaTarget": "reservations",
+            "layout": "grid",
+            "backgroundStyle": "default",
+            "visible": true,
+            "sortOrder": 5
+          },
+          {
+            "id": "sec-promo",
+            "type": "promo_banner",
+            "title": "Curated offers for the season",
+            "subtitle": "05. Seasonal Privileges",
+            "description": "Use seasonal privileges on dinner pickups, lunch collections, and tasting flights.",
+            "ctaLabel": "View All Privileges",
+            "ctaTarget": "gallery",
+            "layout": "grid",
+            "backgroundStyle": "default",
+            "visible": true,
+            "sortOrder": 6
+          },
+          {
+            "id": "sec-gallery",
+            "type": "gallery",
+            "title": "Light is our quietest ingredient.",
+            "subtitle": "Architectural Sanctuary",
+            "description": "Experience how our courtyard shifts from bright celadon morning tea to deep midnight jade dining.",
+            "ctaLabel": "Book the Courtyard",
+            "ctaTarget": "reservations",
+            "imageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+            "layout": "centered",
+            "backgroundStyle": "surface",
+            "visible": true,
+            "sortOrder": 7
+          },
+          {
+            "id": "sec-chef",
+            "type": "chef_intro",
+            "title": "Hands behind the flame and glaze",
+            "subtitle": "07. The Culinary Brigade",
+            "description": "Executive Chef Lin Wei, Dim Sum Master Zhao Ming, and Tea Director Mei Chen.",
+            "ctaLabel": "Full Story & Lineage",
+            "ctaTarget": "story",
+            "imageUrl": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+            "layout": "grid",
+            "backgroundStyle": "alt",
+            "visible": true,
+            "sortOrder": 8
+          },
+          {
+            "id": "sec-testimonials",
+            "type": "testimonials",
+            "title": "Reflections from the table",
+            "subtitle": "08. Critical Notes & Verified Diners",
+            "description": "Voices from critics, historians, and returning courtyard guests.",
+            "ctaLabel": "Reserve Tonight",
+            "ctaTarget": "reservations",
+            "layout": "grid",
+            "backgroundStyle": "alt",
+            "visible": true,
+            "sortOrder": 9
+          },
+          {
+            "id": "sec-reservations",
+            "type": "reservations",
+            "title": "Reserve beneath the cedar lanterns.",
+            "subtitle": "Evening Table Allocation · Instant Confirmation",
+            "description": "Tables release 30 days ahead across our Pine Courtyard, Hearth Counter, and private suites.",
+            "ctaLabel": "Book a Table Now",
+            "ctaTarget": "reservations",
+            "layout": "split",
+            "backgroundStyle": "surface",
+            "visible": true,
+            "sortOrder": 10
+          },
+          {
+            "id": "sec-newsletter",
+            "type": "newsletter",
+            "title": "Seasonal menu dispatches",
+            "subtitle": "The Celadon Letter",
+            "description": "Receive early seating invitations, new mountain tea harvests, and seasonal tasting menus.",
+            "ctaLabel": "Subscribe",
+            "ctaTarget": "account",
+            "layout": "centered",
+            "backgroundStyle": "alt",
+            "visible": true,
+            "sortOrder": 11
+          },
+          {
+            "id": "sec-contact",
+            "type": "contact",
+            "title": "Guidance before your visit",
+            "subtitle": "09. Visit Qingci",
+            "description": "Location details, service hours, and answers to common dining questions.",
+            "ctaLabel": "Reserve a Table",
+            "ctaTarget": "reservations",
+            "layout": "split",
+            "backgroundStyle": "default",
+            "visible": true,
+            "sortOrder": 12
+          }
+        ],
+        "pages": [
+          {
+            "id": "pg-home",
+            "slug": "home",
+            "title": "Home",
+            "metaDescription": "Qingci contemporary Chinese dining and single-origin tea salon in San Francisco.",
+            "seoKeywords": "chinese restaurant, fine dining, dim sum, tea salon, san francisco",
+            "heading": "Morning steam, glazed porcelain, and quiet light.",
+            "body": "Guided by Song Dynasty celadon restraint and the four daily shifts of courtyard light.",
+            "heroImageUrl": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+            "layout": "circular",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-about",
+            "slug": "story",
+            "title": "Our Story",
+            "metaDescription": "Meet Executive Chef Lin Wei and explore the Song celadon heritage behind Qingci.",
+            "seoKeywords": "chef lin wei, chinese culinary philosophy, tea program",
+            "heading": "Crafted in the rhythm of kiln, flame, and daylight.",
+            "body": "Qingci takes its name from luminous pale-green celadon glazes prized for quiet proportion and warmth.",
+            "heroImageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+            "layout": "editorial",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-menu",
+            "slug": "menu",
+            "title": "Dining Menu",
+            "metaDescription": "Explore twelve chapters of regional Chinese dishes, dumplings, roasts, and tea.",
+            "seoKeywords": "menu, xiao long bao, mapo tofu, peking duck, oolong tea",
+            "heading": "The Dining Menu",
+            "body": "Twenty-four dishes crafted to order across twelve regional chapters.",
+            "heroImageUrl": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+            "layout": "circular",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-food-details",
+            "slug": "food-details",
+            "title": "Dish Details",
+            "metaDescription": "Ingredients, customization choices, spice guidance, and chef notes.",
+            "seoKeywords": "dish details, allergens, dietary options",
+            "heading": "Culinary Provenance & Customization",
+            "body": "Every dish displays preparation technique, flavor architecture, dietary tags, and spice balance.",
+            "layout": "editorial",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-gallery",
+            "slug": "gallery",
+            "title": "Gallery & Offers",
+            "metaDescription": "Photography monograph of Qingci plates, architecture, and seasonal offers.",
+            "seoKeywords": "restaurant gallery, interior design, dining offers",
+            "heading": "Atmosphere & Plates",
+            "body": "Visual monograph responding live to our four daily time-based lighting palettes.",
+            "heroImageUrl": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+            "layout": "circular",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-reservations",
+            "slug": "reservations",
+            "title": "Reservations",
+            "metaDescription": "Book your table in the Pine Courtyard, Hearth Counter, or Celadon Private Suites.",
+            "seoKeywords": "reservations, private dining, book table san francisco",
+            "heading": "Reserve a Table",
+            "body": "Instant table allocation across courtyard, counter, main hall, and private dining rooms.",
+            "layout": "editorial",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-offers",
+            "slug": "offers",
+            "title": "Special Offers",
+            "metaDescription": "Seasonal privileges, lunch sets, and complimentary mountain tea flights.",
+            "seoKeywords": "coupons, discounts, restaurant promotions",
+            "heading": "Seasonal Privileges",
+            "body": "Curated seasonal codes redeemable across pickup, delivery, and courtyard bookings.",
+            "layout": "circular",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-contact",
+            "slug": "contact",
+            "title": "Contact & Visit",
+            "metaDescription": "Address, opening hours, private event inquiries, and concierge line.",
+            "seoKeywords": "location, hours, contact qingci",
+            "heading": "Visit Qingci",
+            "body": "818 Jackson Courtyard, San Francisco, CA 94133.",
+            "layout": "compact",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "pg-faq",
+            "slug": "faq",
+            "title": "FAQ",
+            "metaDescription": "Answers on duck pre-orders, dietary options, delivery radius, and private suites.",
+            "seoKeywords": "faq, dietary, delivery, private events",
+            "heading": "Frequently Asked Questions",
+            "body": "Guidance before your dine-in visit or courier order.",
+            "layout": "compact",
+            "visible": true,
+            "published": true,
+            "isSystem": true,
+            "updatedAt": "2026-12-18T17:10:49.177Z"
+          }
+        ],
+        "header": {
+          "brandName": "Qingci",
+          "tagline": "青瓷灶 · Tea & Hearth",
+          "ctaLabel": "Reserve",
+          "sticky": true,
+          "showLanguageToggle": true,
+          "showThemeSelector": true,
+          "showSearch": true,
+          "showMegaMenu": true,
+          "visible": true,
+          "navItems": [
+            {
+              "id": "nav-home",
+              "label": "Home",
+              "zhLabel": "首页",
+              "target": "home",
+              "visible": true,
+              "sortOrder": 1
+            },
+            {
+              "id": "nav-story",
+              "label": "Our Story",
+              "zhLabel": "故事",
+              "target": "story",
+              "visible": true,
+              "sortOrder": 2
+            },
+            {
+              "id": "nav-menu",
+              "label": "Menu",
+              "zhLabel": "菜单",
+              "target": "menu",
+              "visible": true,
+              "sortOrder": 3
+            },
+            {
+              "id": "nav-gallery",
+              "label": "Gallery",
+              "zhLabel": "画廊",
+              "target": "gallery",
+              "visible": true,
+              "sortOrder": 4
+            },
+            {
+              "id": "nav-offers",
+              "label": "Offers",
+              "zhLabel": "礼遇",
+              "target": "gallery",
+              "scrollSection": "offers",
+              "visible": true,
+              "sortOrder": 5
+            },
+            {
+              "id": "nav-contact",
+              "label": "Contact",
+              "zhLabel": "联系",
+              "target": "home",
+              "scrollSection": "visit",
+              "visible": true,
+              "sortOrder": 6
+            }
+          ]
+        },
+        "footer": {
+          "logoName": "Qingci",
+          "description": "Contemporary Chinese Gastronomy & Tea Salon in San Francisco.",
+          "copyright": "© 2026 Qingci Dining. All rights reserved.",
+          "showNewsletter": true,
+          "showPaymentIcons": true,
+          "socialInstagram": "@qingci.dining",
+          "socialWechat": "QingciSF",
+          "columns": [
+            {
+              "id": "col-explore",
+              "heading": "Explore",
+              "links": [
+                {
+                  "label": "Dining Menu",
+                  "target": "menu"
+                },
+                {
+                  "label": "Table Reservations",
+                  "target": "reservations"
+                },
+                {
+                  "label": "Our Story & Brigade",
+                  "target": "story"
+                },
+                {
+                  "label": "Gallery & Offers",
+                  "target": "gallery"
+                }
+              ]
+            },
+            {
+              "id": "col-guest",
+              "heading": "Guest Services",
+              "links": [
+                {
+                  "label": "Customer Account",
+                  "target": "account"
+                },
+                {
+                  "label": "Private Dining",
+                  "target": "reservations"
+                },
+                {
+                  "label": "Seasonal Privileges",
+                  "target": "gallery"
+                }
+              ]
+            }
+          ]
+        },
+        "popup": {
+          "enabled": false,
+          "title": "Welcome to the Autumn Tea Salon",
+          "message": "Enjoy 15% off your first online pickup or courier order with code CELADON15.",
+          "couponCode": "CELADON15",
+          "ctaLabel": "Explore Menu",
+          "ctaTarget": "menu",
+          "delaySeconds": 4
+        },
+        "seo": {
+          "siteTitle": "Qingci — Contemporary Chinese Gastronomy & Tea Salon",
+          "metaDescription": "A Song-celadon inspired contemporary Chinese restaurant with dynamic four-period lighting, online ordering, and courtyard reservations.",
+          "ogImage": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+          "keywords": "Qingci, Chinese restaurant, fine dining, dim sum, xiao long bao, tea salon, San Francisco",
+          "robotsIndex": true
+        },
+        "mediaLibrary": [
+          {
+            "id": "med-1",
+            "name": "Celadon Heritage Duck",
+            "url": "/src/assets/images/hero_celadon_banquet_1797610722983.jpg",
+            "category": "dishes",
+            "uploadedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "med-2",
+            "name": "Xiao Long Bao Steam",
+            "url": "/src/assets/images/dish_xiaolongbao_steam_1797610722618.jpg",
+            "category": "dishes",
+            "uploadedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "med-3",
+            "name": "Wagyu Mapo Tofu",
+            "url": "/src/assets/images/dish_mapo_wagyu_1797610722951.jpg",
+            "category": "dishes",
+            "uploadedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "med-4",
+            "name": "Wok Scallion Noodles",
+            "url": "/src/assets/images/dish_wok_noodles_1797610723227.jpg",
+            "category": "dishes",
+            "uploadedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "med-5",
+            "name": "Pine Courtyard Interior",
+            "url": "/src/assets/images/interior_dining_courtyard_1797610724659.jpg",
+            "category": "interior",
+            "uploadedAt": "2026-12-18T17:10:49.177Z"
+          },
+          {
+            "id": "med-6",
+            "name": "Chef Lin Wei Portrait",
+            "url": "/src/assets/images/chef_artisan_portrait_1797610725495.jpg",
+            "category": "team",
+            "uploadedAt": "2026-12-18T17:10:49.177Z"
+          }
+        ]
+      }
+    }
+  ],
+  "cmsScheduledAt": null,
+  "designConfig": {
+    "activeGlobalPalette": "celadon",
+    "autoSchedule": true,
+    "defaultMode": "auto",
+    "themes": {
+      "morning": {
+        "label": "Morning",
+        "chapter": "Celadon Mist",
+        "hours": "05:00 – 11:59",
+        "startHour": 5,
+        "endHour": 12,
+        "bg": "#f4f3ec",
+        "bgAlt": "#eceee5",
+        "surface": "#fbfbf7",
+        "surfaceElevated": "#ffffff",
+        "text": "#162620",
+        "textSecondary": "#344a42",
+        "textMuted": "#586c64",
+        "primary": "#275b4c",
+        "primaryHover": "#1e473b",
+        "primaryInk": "#f7f8f4",
+        "secondary": "#b36b43",
+        "accent": "#3d7a66",
+        "ctaBg": "#162620",
+        "ctaInk": "#f7f8f4",
+        "border": "rgba(22, 38, 32, 0.11)",
+        "shadowStrength": "soft",
+        "isDark": false
+      },
+      "afternoon": {
+        "label": "Afternoon",
+        "chapter": "Kiln & Courtyard",
+        "hours": "12:00 – 16:59",
+        "startHour": 12,
+        "endHour": 17,
+        "bg": "#f7f2e9",
+        "bgAlt": "#eee6d8",
+        "surface": "#fcf9f3",
+        "surfaceElevated": "#fffdf9",
+        "text": "#231a14",
+        "textSecondary": "#48382e",
+        "textMuted": "#6e5a4d",
+        "primary": "#ae4e28",
+        "primaryHover": "#8f3e1e",
+        "primaryInk": "#fdf9f4",
+        "secondary": "#535f3c",
+        "accent": "#bd7f24",
+        "ctaBg": "#ae4e28",
+        "ctaInk": "#fdf9f4",
+        "border": "rgba(35, 26, 20, 0.12)",
+        "shadowStrength": "medium",
+        "isDark": false
+      },
+      "evening": {
+        "label": "Evening",
+        "chapter": "Plum Dusk",
+        "hours": "17:00 – 19:59",
+        "startHour": 17,
+        "endHour": 20,
+        "bg": "#201720",
+        "bgAlt": "#281d28",
+        "surface": "#2c202c",
+        "surfaceElevated": "#362835",
+        "text": "#f4eae0",
+        "textSecondary": "#dfd0c4",
+        "textMuted": "#bda4aa",
+        "primary": "#d48655",
+        "primaryHover": "#e2996a",
+        "primaryInk": "#1e151d",
+        "secondary": "#8c4459",
+        "accent": "#dfb07f",
+        "ctaBg": "#d48655",
+        "ctaInk": "#1c131b",
+        "border": "rgba(244, 234, 224, 0.13)",
+        "shadowStrength": "deep",
+        "isDark": true
+      },
+      "night": {
+        "label": "Night",
+        "chapter": "Midnight Jade",
+        "hours": "20:00 – 04:59",
+        "startHour": 20,
+        "endHour": 5,
+        "bg": "#0c1412",
+        "bgAlt": "#101b18",
+        "surface": "#14201d",
+        "surfaceElevated": "#1b2a26",
+        "text": "#edf0ea",
+        "textSecondary": "#cfd7d2",
+        "textMuted": "#93a39c",
+        "primary": "#c9a96e",
+        "primaryHover": "#d8bc86",
+        "primaryInk": "#0d1513",
+        "secondary": "#2e6f5e",
+        "accent": "#c9a96e",
+        "ctaBg": "#c9a96e",
+        "ctaInk": "#0d1513",
+        "border": "rgba(237, 240, 234, 0.11)",
+        "shadowStrength": "deep",
+        "isDark": true
+      }
+    },
+    "components": {
+      "cardVariant": "signature",
+      "buttonShape": "pill",
+      "cardRadiusPx": 32,
+      "circularImageScale": 100,
+      "showDecorativeRings": true,
+      "hoverLift": true,
+      "motionSpeed": "calm",
+      "sectionSpacing": "balanced",
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Plus Jakarta Sans"
+    }
+  },
+  "ingredients": [
+    {
+      "id": "ing-duck",
+      "name": "Heritage Whole Duck",
+      "category": "Poultry",
+      "unit": "birds",
+      "quantity": 14,
+      "reorderLevel": 8,
+      "unitCost": 28,
+      "supplierId": "sup-heritage",
+      "linkedDishIds": [
+        "dish-peking-duck"
+      ],
+      "autoDisableDishes": true,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ing-wagyu",
+      "name": "A5 Wagyu Brisket",
+      "category": "Beef",
+      "unit": "kg",
+      "quantity": 3.2,
+      "reorderLevel": 4,
+      "unitCost": 118,
+      "supplierId": "sup-heritage",
+      "linkedDishIds": [
+        "dish-wagyu-mapo",
+        "dish-short-rib"
+      ],
+      "autoDisableDishes": true,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ing-douban",
+      "name": "3-Year Pixian Doubanjiang",
+      "category": "Ferments",
+      "unit": "jars",
+      "quantity": 6,
+      "reorderLevel": 5,
+      "unitCost": 22,
+      "supplierId": "sup-spice",
+      "linkedDishIds": [
+        "dish-wagyu-mapo"
+      ],
+      "autoDisableDishes": false,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ing-crab-roe",
+      "name": "Golden Crab Roe",
+      "category": "Seafood",
+      "unit": "kg",
+      "quantity": 1.8,
+      "reorderLevel": 2.5,
+      "unitCost": 92,
+      "supplierId": "sup-heritage",
+      "linkedDishIds": [
+        "dish-xlb-crab"
+      ],
+      "autoDisableDishes": true,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ing-flour",
+      "name": "Stone-Milled Winter Wheat Flour",
+      "category": "Pantry",
+      "unit": "kg",
+      "quantity": 26,
+      "reorderLevel": 10,
+      "unitCost": 3.5,
+      "supplierId": "sup-produce",
+      "linkedDishIds": [
+        "dish-scallion-noodles",
+        "dish-xlb-crab"
+      ],
+      "autoDisableDishes": false,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ing-oolong",
+      "name": "Alishan High-Mountain Oolong",
+      "category": "Tea",
+      "unit": "kg",
+      "quantity": 2.4,
+      "reorderLevel": 1.2,
+      "unitCost": 140,
+      "supplierId": "sup-tea",
+      "linkedDishIds": [
+        "dish-alishan-oolong"
+      ],
+      "autoDisableDishes": true,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ing-matsutake",
+      "name": "Foraged Matsutake Mushrooms",
+      "category": "Produce",
+      "unit": "kg",
+      "quantity": 0.9,
+      "reorderLevel": 1.5,
+      "unitCost": 165,
+      "supplierId": "sup-produce",
+      "linkedDishIds": [
+        "dish-matsutake-broth"
+      ],
+      "autoDisableDishes": false,
+      "updatedAt": "2026-12-18T17:10:49.178Z"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-heritage",
+      "name": "Sonoma Heritage Poultry",
+      "contactName": "David Park",
+      "email": "orders@sonomaheritage.example",
+      "phone": "+1 (707) 555-0192",
+      "specialty": "Pasture-raised Pekin ducks & poultry",
+      "leadTimeDays": 2,
+      "active": true
+    },
+    {
+      "id": "sup-spice",
+      "name": "Chengdu Ferment Co.",
+      "contactName": "Hui Zhang",
+      "email": "trade@chengduferment.example",
+      "phone": "+1 (415) 555-0174",
+      "specialty": "Aged Pixian doubanjiang, Sichuan peppercorn, black vinegar",
+      "leadTimeDays": 5,
+      "active": true
+    },
+    {
+      "id": "sup-tea",
+      "name": "High-Mountain Leaf Collective",
+      "contactName": "Lin Chen",
+      "email": "harvest@mountainleaf.example",
+      "phone": "+1 (415) 555-0148",
+      "specialty": "Alishan oolong, Longjing, vintage Yunnan pu-erh",
+      "leadTimeDays": 7,
+      "active": true
+    },
+    {
+      "id": "sup-produce",
+      "name": "Half Moon Bay Heirloom Farms",
+      "contactName": "Elena Morales",
+      "email": "farm@hmbheirloom.example",
+      "phone": "+1 (650) 555-0163",
+      "specialty": "Seasonal wild mushrooms, winter scallions, greens",
+      "leadTimeDays": 1,
+      "active": true
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "date": "2026-12-16",
+      "category": "ingredients",
+      "description": "Weekly heritage duck & poultry delivery",
+      "vendor": "Sonoma Heritage Poultry",
+      "amount": 640,
+      "status": "paid",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "exp-2",
+      "date": "2026-12-14",
+      "category": "ingredients",
+      "description": "Wild mushrooms & heirloom greens restock",
+      "vendor": "Half Moon Bay Heirloom Farms",
+      "amount": 410,
+      "status": "paid",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "exp-3",
+      "date": "2026-12-12",
+      "category": "labor",
+      "description": "Kitchen & dim sum brigade payroll cycle",
+      "vendor": "Internal Payroll",
+      "amount": 2450,
+      "status": "paid",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "exp-4",
+      "date": "2026-12-10",
+      "category": "utilities",
+      "description": "Gas hearth, steam line & electricity",
+      "vendor": "Bay Civic Energy",
+      "amount": 520,
+      "status": "paid",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "exp-5",
+      "date": "2026-12-08",
+      "category": "marketing",
+      "description": "Autumn tea salon print invitation cards",
+      "vendor": "Presswork SF",
+      "amount": 280,
+      "status": "paid",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "exp-6",
+      "date": "2026-12-06",
+      "category": "ingredients",
+      "description": "Alishan oolong harvest reserve lot",
+      "vendor": "High-Mountain Leaf Collective",
+      "amount": 390,
+      "status": "pending",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "customerName": "Adrian Mercer",
+      "email": "adrian@pacifictable.example",
+      "dishName": "Lacquered Heritage Duck",
+      "rating": 5,
+      "comment": "Whispering ceramic calm paired with unmistakable wok-hei and amber crisp duck skin.",
+      "verified": true,
+      "status": "published",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "rev-2",
+      "customerName": "Dr. Grace Okafor",
+      "dishName": "Crab Roe Xiao Long Bao",
+      "rating": 5,
+      "comment": "Every fold held golden broth cleanly while dusk shifted the courtyard light.",
+      "verified": true,
+      "status": "published",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "rev-3",
+      "customerName": "Kenji Watanabe",
+      "dishName": "Alishan High-Mountain Oolong",
+      "rating": 4.9,
+      "comment": "Remarkable tea temperature discipline and effortless harmony alongside roast courses.",
+      "verified": true,
+      "status": "published",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "rev-4",
+      "customerName": "Hannah Brooks",
+      "dishName": "A5 Wagyu Mapo Tofu",
+      "rating": 4.6,
+      "comment": "Bold numbing perfume without overpowering the silky tofu. Fast pickup packaging.",
+      "verified": true,
+      "status": "pending",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    }
+  ],
+  "subscribers": [
+    {
+      "id": "sub-1",
+      "email": "meiling.zhou@example.com",
+      "name": "Mei-Ling Zhou",
+      "source": "checkout",
+      "subscribedAt": "2026-12-18T17:10:49.178Z",
+      "active": true
+    },
+    {
+      "id": "sub-2",
+      "email": "julian.vance@example.com",
+      "name": "Julian Vance",
+      "source": "footer",
+      "subscribedAt": "2026-12-18T17:10:49.178Z",
+      "active": true
+    },
+    {
+      "id": "sub-3",
+      "email": "claire.dupont@example.com",
+      "name": "Claire Dupont",
+      "source": "popup",
+      "subscribedAt": "2026-12-18T17:10:49.178Z",
+      "active": true
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "cmp-1",
+      "name": "Autumn Tea Salon Launch",
+      "channel": "email",
+      "status": "active",
+      "subject": "Complimentary high-mountain oolong with evening seating",
+      "audience": "All Subscribers",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-17",
+      "couponCode": "FIRSTTEA",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "cmp-2",
+      "name": "Midweek Pickup Privilege",
+      "channel": "banner",
+      "status": "active",
+      "subject": "15% off handcrafted dumplings & wok favorites",
+      "audience": "Repeat Pickup Guests",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-08",
+      "couponCode": "CELADON15",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "cmp-3",
+      "name": "Lunar Harvest Private Tasting",
+      "channel": "email",
+      "status": "scheduled",
+      "subject": "Early access for Celadon Suite tables",
+      "audience": "VIP Tier",
+      "startDate": "2026-12-28",
+      "endDate": "2027-02-01",
+      "couponCode": "AUTUMN20",
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    }
+  ],
+  "loyaltyTiers": [
+    {
+      "id": "tier-mist",
+      "name": "Celadon Mist",
+      "minPoints": 0,
+      "multiplier": 1,
+      "perks": "Birthday tea carafe & early seasonal notes"
+    },
+    {
+      "id": "tier-kiln",
+      "name": "Kiln Member",
+      "minPoints": 500,
+      "multiplier": 1.25,
+      "perks": "Priority courtyard bookings & complimentary delivery"
+    },
+    {
+      "id": "tier-jade",
+      "name": "Midnight Jade",
+      "minPoints": 1500,
+      "multiplier": 1.5,
+      "perks": "Chef Counter invitations & private tea cellar access"
+    }
+  ],
+  "dashboardWidgets": [
+    {
+      "id": "revenue_overview",
+      "label": "Revenue Overview",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 1
+    },
+    {
+      "id": "today_orders",
+      "label": "Active & Total Orders",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 2
+    },
+    {
+      "id": "pending_orders",
+      "label": "Average Order Value",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 3
+    },
+    {
+      "id": "active_reservations",
+      "label": "Active Reservations",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 4
+    },
+    {
+      "id": "sales_chart",
+      "label": "Revenue vs Expenses Chart",
+      "visible": true,
+      "size": "wide",
+      "sortOrder": 5
+    },
+    {
+      "id": "order_status_donut",
+      "label": "Order Status Distribution",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 6
+    },
+    {
+      "id": "popular_dishes",
+      "label": "Popular Dishes",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 7
+    },
+    {
+      "id": "recent_transactions",
+      "label": "Recent Transactions",
+      "visible": true,
+      "size": "wide",
+      "sortOrder": 8
+    },
+    {
+      "id": "low_stock_alerts",
+      "label": "Low-Stock Alerts",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 9
+    },
+    {
+      "id": "recent_reviews",
+      "label": "Recent Guest Reviews",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 10
+    },
+    {
+      "id": "customer_activity",
+      "label": "Customer Activity",
+      "visible": true,
+      "size": "compact",
+      "sortOrder": 11
+    },
+    {
+      "id": "business_performance",
+      "label": "Business Health Snapshot",
+      "visible": true,
+      "size": "wide",
+      "sortOrder": 12
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-1",
+      "type": "inventory",
+      "title": "Low stock: A5 Wagyu Brisket",
+      "message": "Current inventory (3.2 kg) is below reorder threshold (4.0 kg).",
+      "severity": "warning",
+      "read": false,
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ntf-2",
+      "type": "inventory",
+      "title": "Low stock: Golden Crab Roe",
+      "message": "1.8 kg remaining — linked to Crab Roe Xiao Long Bao auto-availability.",
+      "severity": "warning",
+      "read": false,
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    },
+    {
+      "id": "ntf-3",
+      "type": "review",
+      "title": "New guest review awaiting moderation",
+      "message": "Hannah Brooks rated A5 Wagyu Mapo Tofu 4.6 / 5.",
+      "severity": "info",
+      "read": false,
+      "createdAt": "2026-12-18T17:10:49.178Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1",
+      "actorName": "System",
+      "actorRole": "system",
+      "action": "INITIALIZE",
+      "resource": "cms_config",
+      "detail": "Initialized dynamic homepage builder, 9 editable pages, and four time-based themes.",
+      "createdAt": "2026-12-18T17:10:49.179Z"
+    }
+  ],
+  "securitySettings": {
+    "sessionHours": 12,
+    "requireStrongPasswords": true,
+    "notifyOnNewOrder": true,
+    "notifyOnLowStock": true,
+    "notifyOnReview": true
+  }
+}

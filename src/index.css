@@ -1,0 +1,380 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* =========================================================================
+   DYNAMIC TIME-BASED COLOR & GLASS INTELLIGENCE SYSTEM
+   Morning (05:00–11:59): Celadon Mist
+   Afternoon (12:00–16:59): Kiln & Courtyard
+   Evening (17:00–19:59): Plum Dusk
+   Night (20:00–04:59): Midnight Jade & Ink
+   ========================================================================= */
+
+:root,
+html[data-theme="morning"] {
+  --bg: #f4f3ec;
+  --bg-alt: #eceee5;
+  --surface: #fbfbf7;
+  --surface-elevated: #ffffff;
+  --surface-muted: #e5e8dd;
+  --glass-bg: rgba(251, 251, 247, 0.78);
+  --glass-strong: rgba(255, 255, 255, 0.92);
+  --text: #162620;
+  --text-secondary: #344a42;
+  --text-muted: #586c64;
+  --border: rgba(22, 38, 32, 0.11);
+  --border-strong: rgba(22, 38, 32, 0.22);
+  --primary: #275b4c;
+  --primary-hover: #1e473b;
+  --primary-ink: #f7f8f4;
+  --secondary: #b36b43;
+  --accent: #3d7a66;
+  --accent-soft: rgba(39, 91, 76, 0.1);
+  --cta-bg: #162620;
+  --cta-hover: #275b4c;
+  --cta-ink: #f7f8f4;
+  --header-bg: rgba(244, 243, 236, 0.84);
+  --scrim-start: rgba(22, 38, 32, 0.74);
+  --scrim-mid: rgba(22, 38, 32, 0.26);
+  --photo-filter: brightness(1.04) saturate(0.96) contrast(0.98);
+  --ambient-glow: radial-gradient(ellipse 70% 45% at 78% 12%, rgba(162, 198, 178, 0.34), transparent 72%);
+  --shadow-soft: 0 22px 52px -24px rgba(22, 38, 32, 0.2);
+  --shadow-float: 0 14px 40px -16px rgba(22, 38, 32, 0.18), 0 0 0 1px rgba(22, 38, 32, 0.08);
+  color-scheme: light;
+}
+
+html[data-theme="afternoon"] {
+  --bg: #f7f2e9;
+  --bg-alt: #eee6d8;
+  --surface: #fcf9f3;
+  --surface-elevated: #fffdf9;
+  --surface-muted: #e7ddd0;
+  --glass-bg: rgba(252, 249, 243, 0.8);
+  --glass-strong: rgba(255, 253, 249, 0.94);
+  --text: #231a14;
+  --text-secondary: #48382e;
+  --text-muted: #6e5a4d;
+  --border: rgba(35, 26, 20, 0.12);
+  --border-strong: rgba(35, 26, 20, 0.24);
+  --primary: #ae4e28;
+  --primary-hover: #8f3e1e;
+  --primary-ink: #fdf9f4;
+  --secondary: #535f3c;
+  --accent: #bd7f24;
+  --accent-soft: rgba(174, 78, 40, 0.11);
+  --cta-bg: #ae4e28;
+  --cta-hover: #8f3e1e;
+  --cta-ink: #fdf9f4;
+  --header-bg: rgba(247, 242, 233, 0.86);
+  --scrim-start: rgba(28, 19, 14, 0.78);
+  --scrim-mid: rgba(28, 19, 14, 0.3);
+  --photo-filter: brightness(1.02) saturate(1.08) contrast(1.03) sepia(0.06);
+  --ambient-glow: radial-gradient(ellipse 68% 48% at 22% 10%, rgba(214, 143, 88, 0.28), transparent 72%);
+  --shadow-soft: 0 24px 55px -24px rgba(35, 26, 20, 0.22);
+  --shadow-float: 0 16px 42px -18px rgba(35, 26, 20, 0.2), 0 0 0 1px rgba(35, 26, 20, 0.09);
+  color-scheme: light;
+}
+
+html[data-theme="evening"] {
+  --bg: #201720;
+  --bg-alt: #281d28;
+  --surface: #2c202c;
+  --surface-elevated: #362835;
+  --surface-muted: #3d2d3b;
+  --glass-bg: rgba(44, 32, 44, 0.78);
+  --glass-strong: rgba(44, 32, 44, 0.94);
+  --text: #f4eae0;
+  --text-secondary: #dfd0c4;
+  --text-muted: #bda4aa;
+  --border: rgba(244, 234, 224, 0.13);
+  --border-strong: rgba(244, 234, 224, 0.26);
+  --primary: #d48655;
+  --primary-hover: #e2996a;
+  --primary-ink: #1e151d;
+  --secondary: #8c4459;
+  --accent: #dfb07f;
+  --accent-soft: rgba(212, 134, 85, 0.18);
+  --cta-bg: #d48655;
+  --cta-hover: #e2996a;
+  --cta-ink: #1c131b;
+  --header-bg: rgba(32, 23, 32, 0.84);
+  --scrim-start: rgba(20, 12, 20, 0.84);
+  --scrim-mid: rgba(20, 12, 20, 0.4);
+  --photo-filter: brightness(0.92) saturate(1.06) contrast(1.06) sepia(0.08);
+  --ambient-glow: radial-gradient(ellipse 75% 50% at 80% 18%, rgba(212, 134, 85, 0.22), transparent 72%);
+  --shadow-soft: 0 26px 60px -22px rgba(0, 0, 0, 0.58);
+  --shadow-float: 0 18px 46px -18px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(244, 234, 224, 0.12);
+  color-scheme: dark;
+}
+
+html[data-theme="night"] {
+  --bg: #0c1412;
+  --bg-alt: #101b18;
+  --surface: #14201d;
+  --surface-elevated: #1b2a26;
+  --surface-muted: #20322d;
+  --glass-bg: rgba(20, 32, 29, 0.78);
+  --glass-strong: rgba(20, 32, 29, 0.94);
+  --text: #edf0ea;
+  --text-secondary: #cfd7d2;
+  --text-muted: #93a39c;
+  --border: rgba(237, 240, 234, 0.11);
+  --border-strong: rgba(201, 169, 110, 0.34);
+  --primary: #c9a96e;
+  --primary-hover: #d8bc86;
+  --primary-ink: #0d1513;
+  --secondary: #2e6f5e;
+  --accent: #c9a96e;
+  --accent-soft: rgba(201, 169, 110, 0.15);
+  --cta-bg: #c9a96e;
+  --cta-hover: #d8bc86;
+  --cta-ink: #0d1513;
+  --header-bg: rgba(12, 20, 18, 0.84);
+  --scrim-start: rgba(6, 11, 10, 0.88);
+  --scrim-mid: rgba(6, 11, 10, 0.44);
+  --photo-filter: brightness(0.86) saturate(0.95) contrast(1.09);
+  --ambient-glow: radial-gradient(ellipse 72% 48% at 62% 8%, rgba(46, 111, 94, 0.3), transparent 72%);
+  --shadow-soft: 0 28px 65px -24px rgba(0, 0, 0, 0.65);
+  --shadow-float: 0 18px 46px -16px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(201, 169, 110, 0.16);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    transition: background-color 480ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 480ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    transition: background-color 480ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 480ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* =========================================================================
+   QINGCI SCULPTURAL SHAPE SYSTEM
+   Full circles, concentric rings, ellipses, capsules, and organic forms
+   (No arches, domes, or semicircular masks)
+   ========================================================================= */
+
+.organic-card {
+  border-radius: 36px 14px 36px 14px;
+}
+
+.organic-card-alt {
+  border-radius: 14px 36px 14px 36px;
+}
+
+.vessel-frame {
+  border-radius: 44px 18px 44px 18px;
+}
+
+.pebble-frame {
+  border-radius: 52% 48% 46% 54% / 48% 52% 48% 52%;
+}
+
+.leaf-btn {
+  border-radius: 24px 8px 24px 8px;
+}
+
+.glass-capsule {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: var(--shadow-float);
+}
+
+.glass-panel {
+  background-color: var(--glass-strong);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  box-shadow: var(--shadow-soft);
+}
+
+.theme-surface {
+  background-color: var(--surface);
+  border-color: var(--border);
+  transition: background-color 420ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 420ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-photo {
+  filter: var(--photo-filter);
+  transition: filter 520ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ambient-backdrop {
+  background-image: var(--ambient-glow);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.vertical-editorial {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* =========================================================================
+   CIRCULAR-FIRST VISUAL SYSTEM UTILITIES
+   ========================================================================= */
+
+.oval-frame {
+  border-radius: 50% / 44%;
+}
+
+.oval-tall {
+  border-radius: 50% / 38%;
+}
+
+.concentric-ring {
+  border: 1px dashed var(--border-strong);
+  border-radius: 9999px;
+}
+
+.ring-halo {
+  box-shadow: 0 0 0 1px var(--border), 0 0 0 12px color-mix(in srgb, var(--primary) 6%, transparent);
+}
+
+@keyframes qingci-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: qingci-spin-slow 46s linear infinite;
+}
+
+.spin-reverse-slow {
+  animation: qingci-spin-slow 58s linear infinite reverse;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .spin-slow,
+  .spin-reverse-slow {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================================================
+   INDEPENDENT ENTERPRISE ADMIN SAAS DESIGN SYSTEM
+   Decoupled from the customer storefront's time-based color themes.
+   Strictly neutral slate/zinc surfaces with crisp emerald/amber/rose accents.
+   ========================================================================= */
+.admin-shell {
+  --adm-bg: #f4f5f7;
+  --adm-sidebar: #ffffff;
+  --adm-surface: #ffffff;
+  --adm-surface-alt: #f8fafc;
+  --adm-elevated: #ffffff;
+  --adm-text: #0f172a;
+  --adm-text-secondary: #334155;
+  --adm-text-muted: #64748b;
+  --adm-border: #e2e8f0;
+  --adm-border-strong: #cbd5e1;
+  --adm-accent: #0f766e;
+  --adm-accent-hover: #0d625b;
+  --adm-accent-soft: #ccfbf1;
+  --adm-accent-ink: #ffffff;
+  --adm-danger: #e11d48;
+  --adm-warn: #d97706;
+  --adm-success: #059669;
+  --adm-info: #2563eb;
+  font-family: var(--font-sans);
+  background-color: var(--adm-bg);
+  color: var(--adm-text);
+  color-scheme: light;
+}
+
+.admin-shell[data-admin-dark="true"] {
+  --adm-bg: #0b1120;
+  --adm-sidebar: #0f172a;
+  --adm-surface: #111827;
+  --adm-surface-alt: #1e293b;
+  --adm-elevated: #1e293b;
+  --adm-text: #f1f5f9;
+  --adm-text-secondary: #cbd5e1;
+  --adm-text-muted: #94a3b8;
+  --adm-border: rgba(148, 163, 184, 0.16);
+  --adm-border-strong: rgba(148, 163, 184, 0.3);
+  --adm-accent: #14b8a6;
+  --adm-accent-hover: #2dd4bf;
+  --adm-accent-soft: rgba(20, 184, 166, 0.16);
+  --adm-accent-ink: #042f2e;
+  --adm-danger: #fb7185;
+  --adm-warn: #fbbf24;
+  --adm-success: #34d399;
+  --adm-info: #60a5fa;
+  color-scheme: dark;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .admin-shell {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
