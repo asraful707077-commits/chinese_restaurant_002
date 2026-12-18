@@ -1,4 +1,5 @@
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import type {
   AdminNotification,
@@ -114,7 +115,11 @@ export interface StoreSchema {
   };
 }
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const IS_VERCEL = Boolean(process.env.VERCEL || process.env.VERCEL_ENV);
+const SEED_STORE_PATH = path.resolve(process.cwd(), 'data', 'store.json');
+const DATA_DIR = IS_VERCEL
+  ? path.join(os.tmpdir(), 'qingci-data')
+  : path.resolve(process.cwd(), 'data');
 export const UPLOADS_DIR = path.resolve(DATA_DIR, 'uploads');
 const STORE_PATH = path.resolve(DATA_DIR, 'store.json');
 
@@ -1680,15 +1685,20 @@ let cachedStore: StoreSchema | null = null;
 
 export function getStore(): StoreSchema {
   if (cachedStore) return cachedStore;
-  ensureDirs();
-  if (fs.existsSync(STORE_PATH)) {
+  const sourcePath = fs.existsSync(STORE_PATH)
+    ? STORE_PATH
+    : IS_VERCEL && fs.existsSync(SEED_STORE_PATH)
+      ? SEED_STORE_PATH
+      : null;
+
+  if (sourcePath) {
     try {
-      const raw = fs.readFileSync(STORE_PATH, 'utf-8');
+      const raw = fs.readFileSync(sourcePath, 'utf-8');
       const parsed = JSON.parse(raw) as StoreSchema;
       if (parsed && typeof parsed === 'object' && Array.isArray(parsed.dishes) && Array.isArray(parsed.categories)) {
         const migrated = hydrateStore(parsed);
         cachedStore = parsed;
-        if (migrated) saveStore(cachedStore);
+        if (migrated || sourcePath !== STORE_PATH) saveStore(cachedStore);
         return cachedStore;
       }
     } catch {
@@ -1701,11 +1711,15 @@ export function getStore(): StoreSchema {
 }
 
 export function saveStore(store: StoreSchema): void {
-  ensureDirs();
-  const tmpPath = path.resolve(DATA_DIR, `store.${process.pid}.${Date.now()}.tmp`);
-  fs.writeFileSync(tmpPath, JSON.stringify(store, null, 2), 'utf-8');
-  fs.renameSync(tmpPath, STORE_PATH);
   cachedStore = store;
+  try {
+    ensureDirs();
+    const tmpPath = path.resolve(DATA_DIR, `store.${process.pid}.${Date.now()}.tmp`);
+    fs.writeFileSync(tmpPath, JSON.stringify(store, null, 2), 'utf-8');
+    fs.renameSync(tmpPath, STORE_PATH);
+  } catch (err) {
+    console.error('Failed to persist store.json:', err);
+  }
 }
 
 export function toPublicUser(user: StoredUser): UserProfile {
